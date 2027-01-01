@@ -2,11 +2,11 @@
 
 namespace App\Console\Commands;
 
-use Closure;
 use App\Models\Event;
 use App\Models\Order;
 use App\Models\OrderStatus;
 use Barryvdh\DomPDF\Facade\Pdf;
+use Closure;
 use Illuminate\Console\Command;
 use Illuminate\Database\Eloquent\Collection;
 use Illuminate\Support\Facades\Storage;

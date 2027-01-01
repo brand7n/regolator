@@ -2,7 +2,6 @@
 
 namespace App\Filament\Resources\OrderResource\Pages;
 
-use Throwable;
 use App\Filament\Resources\OrderResource;
 use App\Filament\Resources\UserResource;
 use App\Mail\PaymentConfirmation;
@@ -14,6 +13,7 @@ use Filament\Notifications\Notification;
 use Filament\Resources\Pages\EditRecord;
 use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Mail;
+use Throwable;
 
 class EditOrder extends EditRecord
 {

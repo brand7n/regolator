@@ -2,9 +2,9 @@
 
 namespace App\Livewire\Auth;
 
-use Exception;
 use App\Mail\QuickLogin;
 use App\Models\User;
+use Exception;
 use Illuminate\Contracts\View\View;
 use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Mail;

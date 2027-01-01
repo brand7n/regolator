@@ -105,6 +105,26 @@ class EventTrack extends Model
     }
 
     /**
+     * A minimal GPX document around a polyline, for activities that arrive as
+     * coordinates (a Strava stream) rather than as a file.
+     *
+     * @param  array<int, array{0: float|int, 1: float|int}>  $points
+     */
+    public static function gpxXml(string $name, array $points): string
+    {
+        $trkpts = '';
+
+        foreach ($points as $point) {
+            $trkpts .= '<trkpt lat="'.$point[0].'" lon="'.$point[1].'"></trkpt>';
+        }
+
+        return '<?xml version="1.0" encoding="UTF-8"?>'
+            .'<gpx version="1.1" creator="Regolator" xmlns="http://www.topografix.com/GPX/1/1">'
+            .'<trk><name>'.htmlspecialchars($name, ENT_XML1).'</name>'
+            .'<trkseg>'.$trkpts.'</trkseg></trk></gpx>';
+    }
+
+    /**
      * Shape a set of events' tracks into what the Leaflet map consumes.
      *
      * Many-event maps ship the coarse tier only so a few hundred tracks fit on

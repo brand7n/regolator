@@ -2,7 +2,6 @@
 
 namespace App\Filament\Resources\OrderResource\Pages;
 
-use Throwable;
 use App\Filament\Resources\OrderResource;
 use App\Mail\RegoInvite;
 use App\Models\Order;
@@ -10,6 +9,7 @@ use App\Models\OrderStatus;
 use Filament\Resources\Pages\CreateRecord;
 use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Mail;
+use Throwable;
 
 class CreateOrder extends CreateRecord
 {

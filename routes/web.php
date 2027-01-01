@@ -3,10 +3,12 @@
 use App\Models\Event;
 use App\Models\Kennel;
 use App\Models\User;
+use App\Support\Strava;
 use Illuminate\Http\Request;
 use Illuminate\Support\Carbon;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Route;
+use Illuminate\Support\Str;
 
 Route::get('/', function () {
     return redirect('dashboard');
@@ -53,6 +55,38 @@ Route::middleware([
             'to' => $to,
         ]);
     })->name('tracks.index');
+    Route::view('/tracks/import', 'tracks.import')->name('tracks.import');
+    Route::get('/strava/connect', function (Request $request) {
+        abort_unless(Strava::configured(), 404);
+
+        $state = Str::random(40);
+        $request->session()->put('strava_state', $state);
+
+        return redirect()->away(Strava::authorizeUrl($state));
+    })->name('strava.connect');
+    Route::get('/strava/callback', function (Request $request) {
+        $state = $request->session()->pull('strava_state');
+
+        abort_unless(is_string($state) && hash_equals($state, (string) $request->query('state')), 403);
+
+        if ($request->query('error') !== null) {
+            return redirect('/tracks/import')->withErrors(['strava' => 'Strava authorization was declined.']);
+        }
+
+        $user = $request->user();
+        $payload = $user instanceof User ? Strava::exchange([
+            'code' => (string) $request->query('code'),
+            'grant_type' => 'authorization_code',
+        ]) : null;
+
+        if (! $user instanceof User || $payload === null) {
+            return redirect('/tracks/import')->withErrors(['strava' => 'Strava did not accept that connection — try again.']);
+        }
+
+        Strava::connect($user, $payload);
+
+        return redirect('/tracks/import');
+    })->name('strava.callback');
     Route::get('/events/{event}', function (Event $event) {
         $event->load('creator');
 

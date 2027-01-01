@@ -2,7 +2,6 @@
 
 namespace App\Livewire;
 
-use stdClass;
 use Illuminate\Contracts\Auth\StatefulGuard;
 use Illuminate\Support\Carbon;
 use Illuminate\Support\Collection;
@@ -13,6 +12,7 @@ use Illuminate\Validation\ValidationException;
 use Illuminate\View\View;
 use Laravel\Jetstream\Agent;
 use Livewire\Component;
+use stdClass;
 
 class LogoutOtherBrowserSessionsForm extends Component
 {

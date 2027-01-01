@@ -2,9 +2,8 @@
 
 namespace App\Models;
 
-use Throwable;
-use Illuminate\Database\Eloquent\Builder;
 use App\Mail\PaymentConfirmation;
+use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Collection;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
@@ -16,6 +15,7 @@ use Illuminate\Support\Facades\Mail;
 use Spatie\Activitylog\LogOptions;
 use Spatie\Activitylog\Models\Activity;
 use Spatie\Activitylog\Traits\LogsActivity;
+use Throwable;
 
 /**
  * @property int $id

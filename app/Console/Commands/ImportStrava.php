@@ -326,7 +326,7 @@ class ImportStrava extends Command
             return null;
         }
 
-        $xml = $this->gpx((string) ($activity['name'] ?? 'Strava activity'), $raw);
+        $xml = EventTrack::gpxXml((string) ($activity['name'] ?? 'Strava activity'), $raw);
         $points = EventTrack::pointsFrom($xml);
 
         if (count($points) < 2) {
@@ -391,21 +391,6 @@ class ImportStrava extends Command
         }
 
         return $points;
-    }
-
-    /** @param array<int, array{0: float, 1: float}> $points */
-    private function gpx(string $name, array $points): string
-    {
-        $trkpts = '';
-
-        foreach ($points as [$lat, $lng]) {
-            $trkpts .= '<trkpt lat="'.$lat.'" lon="'.$lng.'"></trkpt>';
-        }
-
-        return '<?xml version="1.0" encoding="UTF-8"?>'
-            .'<gpx version="1.1" creator="Regolator" xmlns="http://www.topografix.com/GPX/1/1">'
-            .'<trk><name>'.htmlspecialchars($name, ENT_XML1).'</name>'
-            .'<trkseg>'.$trkpts.'</trkseg></trk></gpx>';
     }
 
     private function owner(): ?User

@@ -2,7 +2,6 @@
 
 namespace App\Filament\Resources\MessageResource\Pages;
 
-use Throwable;
 use App\Filament\Resources\MessageResource;
 use App\Jobs\SendEventMessage;
 use App\Mail\EventMessage;
@@ -18,6 +17,7 @@ use Filament\Resources\Pages\EditRecord;
 use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\HtmlString;
+use Throwable;
 
 class EditMessage extends EditRecord
 {

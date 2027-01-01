@@ -2,13 +2,13 @@
 
 namespace App\Filament\Resources;
 
-use Filament\Actions\Action;
-use Filament\Actions\DeleteAction;
-use Filament\Actions\BulkActionGroup;
-use Filament\Actions\DeleteBulkAction;
 use App\Filament\Resources\EventTrackResource\Pages;
 use App\Models\EventTrack;
 use App\Models\Kennel;
+use Filament\Actions\Action;
+use Filament\Actions\BulkActionGroup;
+use Filament\Actions\DeleteAction;
+use Filament\Actions\DeleteBulkAction;
 use Filament\Resources\Resource;
 use Filament\Tables;
 use Filament\Tables\Table;
@@ -19,7 +19,7 @@ class EventTrackResource extends Resource
 {
     protected static ?string $model = EventTrack::class;
 
-    protected static string | \BackedEnum | null $navigationIcon = 'heroicon-o-map';
+    protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-map';
 
     protected static ?string $slug = 'tracks';
 

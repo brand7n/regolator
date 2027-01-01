@@ -4,9 +4,9 @@ namespace App\Models;
 
 // use Illuminate\Contracts\Auth\MustVerifyEmail;
 use Exception;
-use Illuminate\Database\Eloquent\Builder;
 use Filament\Models\Contracts\FilamentUser;
 use Filament\Panel;
+use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Collection;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Relations\HasMany;
@@ -47,6 +47,10 @@ use Spatie\Activitylog\Traits\LogsActivity;
  * @property string|null $comment
  * @property int|null $invited_by_id
  * @property string|null $phone
+ * @property int|null $strava_athlete_id
+ * @property string|null $strava_access_token
+ * @property string|null $strava_refresh_token
+ * @property Carbon|null $strava_expires_at
  * @property-read Collection<int, Activity> $activities
  * @property-read int|null $activities_count
  * @property-read DatabaseNotificationCollection<int, DatabaseNotification> $notifications
@@ -129,6 +133,8 @@ class User extends Authenticatable implements FilamentUser, PasskeyUser
     protected $hidden = [
         'password',
         'remember_token',
+        'strava_access_token',
+        'strava_refresh_token',
         'two_factor_recovery_codes',
         'two_factor_secret',
     ];
@@ -152,7 +158,17 @@ class User extends Authenticatable implements FilamentUser, PasskeyUser
         return [
             'email_verified_at' => 'datetime',
             'password' => 'hashed',
+            'strava_athlete_id' => 'integer',
+            'strava_access_token' => 'encrypted',
+            'strava_refresh_token' => 'encrypted',
+            'strava_expires_at' => 'datetime',
         ];
+    }
+
+    /** Whether this user has lent us Strava access we can still use. */
+    public function stravaConnected(): bool
+    {
+        return filled($this->strava_access_token) && filled($this->strava_refresh_token);
     }
 
     public function setEmailAttribute(string $value): void

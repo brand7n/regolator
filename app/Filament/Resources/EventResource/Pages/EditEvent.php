@@ -2,7 +2,6 @@
 
 namespace App\Filament\Resources\EventResource\Pages;
 
-use Throwable;
 use App\Filament\Resources\EventResource;
 use App\Filament\Resources\EventTrackResource;
 use App\Filament\Resources\MessageResource;
@@ -19,6 +18,7 @@ use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Facades\Storage;
+use Throwable;
 
 class EditEvent extends EditRecord
 {
