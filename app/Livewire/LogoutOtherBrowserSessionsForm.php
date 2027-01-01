@@ -2,6 +2,7 @@
 
 namespace App\Livewire;
 
+use stdClass;
 use Illuminate\Contracts\Auth\StatefulGuard;
 use Illuminate\Support\Carbon;
 use Illuminate\Support\Collection;
@@ -96,7 +97,7 @@ class LogoutOtherBrowserSessionsForm extends Component
     /**
      * Get the current sessions.
      *
-     * @return Collection<int, object{agent: Agent, ip_address: mixed, is_current_device: bool, last_active: string}&\stdClass>
+     * @return Collection<int, object{agent: Agent, ip_address: mixed, is_current_device: bool, last_active: string}&stdClass>
      */
     public function getSessionsProperty()
     {

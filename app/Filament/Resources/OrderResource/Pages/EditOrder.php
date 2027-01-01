@@ -2,6 +2,7 @@
 
 namespace App\Filament\Resources\OrderResource\Pages;
 
+use Throwable;
 use App\Filament\Resources\OrderResource;
 use App\Filament\Resources\UserResource;
 use App\Mail\PaymentConfirmation;
@@ -68,7 +69,7 @@ class EditOrder extends EditRecord
 
                         Mail::to($user)->send(new RegoInvite($user, $event, url('/quicklogin/'.$quickLogin.'?action='.$eventUrl)));
                         Notification::make()->title('Invite sent to '.$user->email)->success()->send();
-                    } catch (\Throwable $e) {
+                    } catch (Throwable $e) {
                         Log::error('failed to resend invite', ['order_id' => $order->id, 'error' => $e->getMessage()]);
                         Notification::make()->title('Failed to send invite')->danger()->send();
                     }
@@ -87,7 +88,7 @@ class EditOrder extends EditRecord
 
                         Mail::to($user)->send(new PaymentConfirmation($user, $event, url('/quicklogin/'.$quickLogin.'?action='.$eventUrl)));
                         Notification::make()->title('Payment confirmation sent to '.$user->email)->success()->send();
-                    } catch (\Throwable $e) {
+                    } catch (Throwable $e) {
                         Log::error('failed to resend payment confirmation', ['order_id' => $order->id, 'error' => $e->getMessage()]);
                         Notification::make()->title('Failed to send confirmation')->danger()->send();
                     }
@@ -109,7 +110,7 @@ class EditOrder extends EditRecord
                 $eventUrl = route('events.show', $event);
 
                 Mail::to($user)->send(new RegoInvite($user, $event, url('/quicklogin/'.$quickLogin.'?action='.$eventUrl)));
-            } catch (\Throwable $e) {
+            } catch (Throwable $e) {
                 Log::error('failed to send invite on order edit', [
                     'order_id' => $order->id,
                     'error' => $e->getMessage(),

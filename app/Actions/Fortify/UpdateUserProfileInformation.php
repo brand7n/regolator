@@ -2,6 +2,7 @@
 
 namespace App\Actions\Fortify;
 
+use Exception;
 use App\Models\User;
 use Illuminate\Contracts\Auth\MustVerifyEmail;
 use Illuminate\Support\Facades\Validator;
@@ -76,13 +77,13 @@ class UpdateUserProfileInformation implements UpdatesUserProfileInformation
         try {
             $parsed = $phoneUtil->parse($phone, 'US'); // use 'AUTO' or user country code
             if (! $phoneUtil->isValidNumber($parsed)) {
-                throw new \Exception('Invalid phone number');
+                throw new Exception('Invalid phone number');
             }
 
             // You can normalize to E.164 format (e.g., +15555551212)
             return $phoneUtil->format($parsed, PhoneNumberFormat::E164);
 
-        } catch (NumberParseException|\Exception $e) {
+        } catch (NumberParseException|Exception $e) {
             throw ValidationException::withMessages([
                 'phone' => ['The phone number is not valid.'],
             ]);

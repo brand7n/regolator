@@ -10,7 +10,7 @@
         "bepsvpt/secure-headers": "^9.1",
         "cognesy/instructor-struct": "^2.14",
         "doctrine/dbal": "^4.2",
-        "filament/filament": "^3.3",
+        "filament/filament": "^4.0",
         "giggsey/libphonenumber-for-php": "^9.0",
         "laravel/framework": "^12.0",
         "laravel/jetstream": "^5.0",

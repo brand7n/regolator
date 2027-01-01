@@ -2,6 +2,8 @@
 
 namespace App\Models;
 
+use Throwable;
+use Illuminate\Database\Eloquent\Builder;
 use App\Mail\PaymentConfirmation;
 use Illuminate\Database\Eloquent\Collection;
 use Illuminate\Database\Eloquent\Model;
@@ -31,19 +33,19 @@ use Spatie\Activitylog\Traits\LogsActivity;
  * @property-read Event|null $event
  * @property-read User|null $user
  *
- * @method static \Illuminate\Database\Eloquent\Builder<static>|Order newModelQuery()
- * @method static \Illuminate\Database\Eloquent\Builder<static>|Order newQuery()
- * @method static \Illuminate\Database\Eloquent\Builder<static>|Order query()
- * @method static \Illuminate\Database\Eloquent\Builder<static>|Order whereComment($value)
- * @method static \Illuminate\Database\Eloquent\Builder<static>|Order whereCreatedAt($value)
- * @method static \Illuminate\Database\Eloquent\Builder<static>|Order whereEventId($value)
- * @method static \Illuminate\Database\Eloquent\Builder<static>|Order whereEventInfo($value)
- * @method static \Illuminate\Database\Eloquent\Builder<static>|Order whereId($value)
- * @method static \Illuminate\Database\Eloquent\Builder<static>|Order whereOrderId($value)
- * @method static \Illuminate\Database\Eloquent\Builder<static>|Order whereStatus($value)
- * @method static \Illuminate\Database\Eloquent\Builder<static>|Order whereUpdatedAt($value)
- * @method static \Illuminate\Database\Eloquent\Builder<static>|Order whereUserId($value)
- * @method static \Illuminate\Database\Eloquent\Builder<static>|Order whereVerifiedAt($value)
+ * @method static Builder<static>|Order newModelQuery()
+ * @method static Builder<static>|Order newQuery()
+ * @method static Builder<static>|Order query()
+ * @method static Builder<static>|Order whereComment($value)
+ * @method static Builder<static>|Order whereCreatedAt($value)
+ * @method static Builder<static>|Order whereEventId($value)
+ * @method static Builder<static>|Order whereEventInfo($value)
+ * @method static Builder<static>|Order whereId($value)
+ * @method static Builder<static>|Order whereOrderId($value)
+ * @method static Builder<static>|Order whereStatus($value)
+ * @method static Builder<static>|Order whereUpdatedAt($value)
+ * @method static Builder<static>|Order whereUserId($value)
+ * @method static Builder<static>|Order whereVerifiedAt($value)
  *
  * @mixin \Eloquent
  *
@@ -209,7 +211,7 @@ class Order extends Model
                 ->causedBy($this->user)
                 ->withProperties(['data' => $data])
                 ->log('transaction retrieved');
-        } catch (\Throwable $t) {
+        } catch (Throwable $t) {
             Log::error('failed to verify order', [
                 'order' => $this,
                 'error' => $t->getMessage(),
@@ -269,7 +271,7 @@ class Order extends Model
 
         try {
             Mail::to($user)->send(new PaymentConfirmation($user, $event, url('/quicklogin/'.$quick_login.'?action='.$eventUrl)));
-        } catch (\Throwable $t) {
+        } catch (Throwable $t) {
             Log::error('failed to send payment confirmation email', [
                 'user' => $user,
                 'error' => $t->getMessage(),

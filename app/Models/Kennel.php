@@ -17,9 +17,9 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
  * @property string|null $full_name
  * @property-read Collection<int, Event> $events
  *
- * @method static \Illuminate\Database\Eloquent\Builder<static>|Kennel newModelQuery()
- * @method static \Illuminate\Database\Eloquent\Builder<static>|Kennel query()
- * @method static \Illuminate\Database\Eloquent\Builder<static>|Kennel whereAbbreviation($value)
+ * @method static Builder<static>|Kennel newModelQuery()
+ * @method static Builder<static>|Kennel query()
+ * @method static Builder<static>|Kennel whereAbbreviation($value)
  */
 class Kennel extends Model
 {

@@ -2,6 +2,7 @@
 
 namespace App\Filament\Resources\EventResource\Pages;
 
+use Throwable;
 use App\Filament\Resources\EventResource;
 use App\Filament\Resources\EventTrackResource;
 use App\Filament\Resources\MessageResource;
@@ -57,7 +58,7 @@ class EditEvent extends EditRecord
             Actions\Action::make('invite_users')
                 ->label('Invite Users')
                 ->icon('heroicon-o-envelope')
-                ->form([
+                ->schema([
                     Select::make('user_ids')
                         ->label('Users')
                         ->multiple()
@@ -102,7 +103,7 @@ class EditEvent extends EditRecord
 
                             Mail::to($user)->send(new RegoInvite($user, $event, url('/quicklogin/'.$quickLogin.'?action='.$eventUrl)));
                             $count++;
-                        } catch (\Throwable $e) {
+                        } catch (Throwable $e) {
                             Log::error('failed to send invite', [
                                 'user_id' => $user->id,
                                 'order_id' => $order->id,

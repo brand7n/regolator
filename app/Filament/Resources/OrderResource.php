@@ -2,6 +2,12 @@
 
 namespace App\Filament\Resources;
 
+use Filament\Schemas\Schema;
+use Filament\Actions\EditAction;
+use Filament\Actions\BulkActionGroup;
+use Filament\Actions\BulkAction;
+use Throwable;
+use Filament\Actions\DeleteBulkAction;
 use App\Filament\Resources\OrderResource\Pages;
 use App\Mail\RegoInvite;
 use App\Models\Order;
@@ -11,7 +17,6 @@ use Filament\Forms\Components\KeyValue;
 use Filament\Forms\Components\Select;
 use Filament\Forms\Components\Textarea;
 use Filament\Forms\Components\TextInput;
-use Filament\Forms\Form;
 use Filament\Notifications\Notification;
 use Filament\Resources\Resource;
 use Filament\Tables;
@@ -24,12 +29,12 @@ class OrderResource extends Resource
 {
     protected static ?string $model = Order::class;
 
-    protected static ?string $navigationIcon = 'heroicon-o-rectangle-stack';
+    protected static string | \BackedEnum | null $navigationIcon = 'heroicon-o-rectangle-stack';
 
-    public static function form(Form $form): Form
+    public static function form(Schema $schema): Schema
     {
-        return $form
-            ->schema([
+        return $schema
+            ->components([
                 Select::make('user_id')->relationship('user', 'name'),
                 Select::make('event_id')->relationship('event', 'name'),
                 TextInput::make('order_id')->readOnly(),
@@ -68,12 +73,12 @@ class OrderResource extends Resource
             ->filters([
                 //
             ])
-            ->actions([
-                Tables\Actions\EditAction::make(),
+            ->recordActions([
+                EditAction::make(),
             ])
-            ->bulkActions([
-                Tables\Actions\BulkActionGroup::make([
-                    Tables\Actions\BulkAction::make('send_invites')
+            ->toolbarActions([
+                BulkActionGroup::make([
+                    BulkAction::make('send_invites')
                         ->label('Send Invites')
                         ->icon('heroicon-o-envelope')
                         ->requiresConfirmation()
@@ -101,7 +106,7 @@ class OrderResource extends Resource
 
                                     Mail::to($user)->send(new RegoInvite($user, $event, url('/quicklogin/'.$quickLogin.'?action='.$eventUrl)));
                                     $count++;
-                                } catch (\Throwable $e) {
+                                } catch (Throwable $e) {
                                     Log::error('failed to send invite', [
                                         'user_id' => $order->user_id,
                                         'order_id' => $order->id,
@@ -124,7 +129,7 @@ class OrderResource extends Resource
                                 ->status($failed ? 'warning' : 'success')
                                 ->send();
                         }),
-                    Tables\Actions\DeleteBulkAction::make(),
+                    DeleteBulkAction::make(),
                 ]),
             ])
             ->defaultSort('updated_at', 'desc')

@@ -2,13 +2,18 @@
 
 namespace App\Filament\Resources;
 
+use Filament\Schemas\Schema;
+use Filament\Schemas\Components\Section;
+use Filament\Schemas\Components\Utilities\Get;
+use Filament\Actions\EditAction;
+use Filament\Actions\BulkActionGroup;
+use Filament\Actions\DeleteBulkAction;
 use App\Filament\Resources\MessageResource\Pages;
 use App\Models\Event;
 use App\Models\Message;
 use App\Models\MessageStatus;
 use App\Models\OrderStatus;
 use Filament\Forms;
-use Filament\Forms\Form;
 use Filament\Resources\Resource;
 use Filament\Tables;
 use Filament\Tables\Filters\SelectFilter;
@@ -18,12 +23,12 @@ class MessageResource extends Resource
 {
     protected static ?string $model = Message::class;
 
-    protected static ?string $navigationIcon = 'heroicon-o-envelope';
+    protected static string | \BackedEnum | null $navigationIcon = 'heroicon-o-envelope';
 
-    public static function form(Form $form): Form
+    public static function form(Schema $schema): Schema
     {
-        return $form
-            ->schema([
+        return $schema
+            ->components([
                 Forms\Components\Select::make('event_id')
                     ->relationship('event', 'name')
                     ->searchable()
@@ -47,7 +52,7 @@ class MessageResource extends Resource
                     ->options(OrderStatus::class)
                     ->helperText('Orders with these statuses will receive the message'),
 
-                Forms\Components\Section::make('Personalization')
+                Section::make('Personalization')
                     ->description('Select fields to include as a reminder section in the email')
                     ->schema([
                         Forms\Components\CheckboxList::make('include_profile_fields')
@@ -64,7 +69,7 @@ class MessageResource extends Resource
                             ]),
                         Forms\Components\CheckboxList::make('include_event_fields')
                             ->label('Event Info Fields')
-                            ->options(function (Forms\Get $get) {
+                            ->options(function (Get $get) {
                                 $eventId = $get('event_id');
                                 if (! $eventId) {
                                     return [];
@@ -120,12 +125,12 @@ class MessageResource extends Resource
                 SelectFilter::make('status')
                     ->options(MessageStatus::class),
             ])
-            ->actions([
-                Tables\Actions\EditAction::make(),
+            ->recordActions([
+                EditAction::make(),
             ])
-            ->bulkActions([
-                Tables\Actions\BulkActionGroup::make([
-                    Tables\Actions\DeleteBulkAction::make(),
+            ->toolbarActions([
+                BulkActionGroup::make([
+                    DeleteBulkAction::make(),
                 ]),
             ])
             ->defaultSort('created_at', 'desc')

@@ -2,6 +2,7 @@
 
 namespace App\Jobs;
 
+use Throwable;
 use App\Mail\EventMessage;
 use App\Models\Message;
 use App\Models\MessageRecipient;
@@ -40,7 +41,7 @@ class SendEventMessage implements ShouldQueue
             $this->messageRecipient->status = MessageRecipientStatus::Sent;
             $this->messageRecipient->sent_at = now();
             $this->messageRecipient->save();
-        } catch (\Throwable $e) {
+        } catch (Throwable $e) {
             Log::error('failed to send event message', [
                 'message_id' => $this->message->id,
                 'user_id' => $user->id,

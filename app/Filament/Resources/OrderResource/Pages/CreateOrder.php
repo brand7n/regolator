@@ -2,6 +2,7 @@
 
 namespace App\Filament\Resources\OrderResource\Pages;
 
+use Throwable;
 use App\Filament\Resources\OrderResource;
 use App\Mail\RegoInvite;
 use App\Models\Order;
@@ -27,7 +28,7 @@ class CreateOrder extends CreateRecord
                 $eventUrl = route('events.show', $event);
 
                 Mail::to($user)->send(new RegoInvite($user, $event, url('/quicklogin/'.$quickLogin.'?action='.$eventUrl)));
-            } catch (\Throwable $e) {
+            } catch (Throwable $e) {
                 Log::error('failed to send invite on order create', [
                     'order_id' => $order->id,
                     'error' => $e->getMessage(),

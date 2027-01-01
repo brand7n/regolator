@@ -4,20 +4,20 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "015a80dd13e4e76bdfc24d06f06c6856",
+    "content-hash": "3adbbe1f0e93b412afc6de0a05cb1c64",
     "packages": [
         {
             "name": "adbario/php-dot-notation",
-            "version": "3.5.0",
+            "version": "3.6.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/adbario/php-dot-notation.git",
-                "reference": "aa09db5a7a365a8d2d8dd7edfa3cd501d1a8acb0"
+                "reference": "b59a609293b22fdb8a7d9fcb4b9b283176463d40"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/adbario/php-dot-notation/zipball/aa09db5a7a365a8d2d8dd7edfa3cd501d1a8acb0",
-                "reference": "aa09db5a7a365a8d2d8dd7edfa3cd501d1a8acb0",
+                "url": "https://api.github.com/repos/adbario/php-dot-notation/zipball/b59a609293b22fdb8a7d9fcb4b9b283176463d40",
+                "reference": "b59a609293b22fdb8a7d9fcb4b9b283176463d40",
                 "shasum": ""
             },
             "require": {
@@ -25,7 +25,10 @@
                 "php": "^7.4 || ^8.0"
             },
             "require-dev": {
+                "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
+                "phpcompatibility/php-compatibility": "^9.3",
                 "phpstan/phpstan": "^2.1",
+                "phpstan/phpstan-phpunit": "^2",
                 "phpunit/phpunit": "^9.5",
                 "squizlabs/php_codesniffer": "^3.7"
             },
@@ -56,9 +59,9 @@
             ],
             "support": {
                 "issues": "https://github.com/adbario/php-dot-notation/issues",
-                "source": "https://github.com/adbario/php-dot-notation/tree/3.5.0"
+                "source": "https://github.com/adbario/php-dot-notation/tree/3.6.0"
             },
-            "time": "2026-04-04T04:29:49+00:00"
+            "time": "2026-11-13T07:38:00+00:00"
         },
         {
             "name": "aimeos/map",
@@ -741,8 +744,170 @@
             "time": "2018-03-26T11:24:36+00:00"
         },
         {
+            "name": "chillerlan/php-qrcode",
+            "version": "5.0.5",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/chillerlan/php-qrcode.git",
+                "reference": "7b66282572fc14075c0507d74d9837dab25b38d6"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/chillerlan/php-qrcode/zipball/7b66282572fc14075c0507d74d9837dab25b38d6",
+                "reference": "7b66282572fc14075c0507d74d9837dab25b38d6",
+                "shasum": ""
+            },
+            "require": {
+                "chillerlan/php-settings-container": "^2.1.6 || ^3.2.1",
+                "ext-mbstring": "*",
+                "php": "^7.4 || ^8.0"
+            },
+            "require-dev": {
+                "chillerlan/php-authenticator": "^4.3.1 || ^5.2.1",
+                "ext-fileinfo": "*",
+                "phan/phan": "^5.5.2",
+                "phpcompatibility/php-compatibility": "10.x-dev",
+                "phpmd/phpmd": "^2.15",
+                "phpunit/phpunit": "^9.6",
+                "setasign/fpdf": "^1.8.2",
+                "slevomat/coding-standard": "^8.23.0",
+                "squizlabs/php_codesniffer": "^4.0.0"
+            },
+            "suggest": {
+                "chillerlan/php-authenticator": "Yet another Google authenticator! Also creates URIs for mobile apps.",
+                "setasign/fpdf": "Required to use the QR FPDF output.",
+                "simple-icons/simple-icons": "SVG icons that you can use to embed as logos in the QR Code"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "chillerlan\\QRCode\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT",
+                "Apache-2.0"
+            ],
+            "authors": [
+                {
+                    "name": "Kazuhiko Arase",
+                    "homepage": "https://github.com/kazuhikoarase/qrcode-generator"
+                },
+                {
+                    "name": "ZXing Authors",
+                    "homepage": "https://github.com/zxing/zxing"
+                },
+                {
+                    "name": "Ashot Khanamiryan",
+                    "homepage": "https://github.com/khanamiryan/php-qrcode-detector-decoder"
+                },
+                {
+                    "name": "Smiley",
+                    "email": "smiley@chillerlan.net",
+                    "homepage": "https://github.com/codemasher"
+                },
+                {
+                    "name": "Contributors",
+                    "homepage": "https://github.com/chillerlan/php-qrcode/graphs/contributors"
+                }
+            ],
+            "description": "A QR Code generator and reader with a user-friendly API. PHP 7.4+",
+            "homepage": "https://github.com/chillerlan/php-qrcode",
+            "keywords": [
+                "phpqrcode",
+                "qr",
+                "qr code",
+                "qr-reader",
+                "qrcode",
+                "qrcode-generator",
+                "qrcode-reader"
+            ],
+            "support": {
+                "docs": "https://php-qrcode.readthedocs.io",
+                "issues": "https://github.com/chillerlan/php-qrcode/issues",
+                "source": "https://github.com/chillerlan/php-qrcode"
+            },
+            "funding": [
+                {
+                    "url": "https://ko-fi.com/codemasher",
+                    "type": "Ko-Fi"
+                }
+            ],
+            "time": "2025-11-23T23:51:44+00:00"
+        },
+        {
+            "name": "chillerlan/php-settings-container",
+            "version": "3.3.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/chillerlan/php-settings-container.git",
+                "reference": "a0a487cbf5344f721eb504bf0f59bada40c381b7"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/chillerlan/php-settings-container/zipball/a0a487cbf5344f721eb504bf0f59bada40c381b7",
+                "reference": "a0a487cbf5344f721eb504bf0f59bada40c381b7",
+                "shasum": ""
+            },
+            "require": {
+                "ext-json": "*",
+                "php": "^8.1"
+            },
+            "require-dev": {
+                "phan/phan": "^5.5.2",
+                "phpmd/phpmd": "^2.15",
+                "phpstan/phpstan": "^2.1.31",
+                "phpstan/phpstan-deprecation-rules": "^2.0.3",
+                "phpunit/phpunit": "^10.5",
+                "slevomat/coding-standard": "^8.22",
+                "squizlabs/php_codesniffer": "^4.0"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "chillerlan\\Settings\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Smiley",
+                    "email": "smiley@chillerlan.net",
+                    "homepage": "https://github.com/codemasher"
+                }
+            ],
+            "description": "A container class for immutable settings objects. Not a DI container.",
+            "homepage": "https://github.com/chillerlan/php-settings-container",
+            "keywords": [
+                "Settings",
+                "configuration",
+                "container",
+                "helper",
+                "property hook"
+            ],
+            "support": {
+                "issues": "https://github.com/chillerlan/php-settings-container/issues",
+                "source": "https://github.com/chillerlan/php-settings-container"
+            },
+            "funding": [
+                {
+                    "url": "https://www.paypal.com/donate?hosted_button_id=WLYUNAT9ZTJZ4",
+                    "type": "custom"
+                },
+                {
+                    "url": "https://ko-fi.com/codemasher",
+                    "type": "ko_fi"
+                }
+            ],
+            "time": "2026-03-20T21:10:52+00:00"
+        },
+        {
             "name": "cognesy/instructor-config",
-            "version": "v2.14.2",
+            "version": "v2.17.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/cognesy/instructor-config.git",
@@ -791,20 +956,20 @@
         },
         {
             "name": "cognesy/instructor-contracts",
-            "version": "v2.14.2",
+            "version": "v2.17.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/cognesy/instructor-contracts.git",
-                "reference": "f4820a4d156278a5f12a8fce4e6716b62bf24c3b"
+                "reference": "f26825401a48b9e2326351c31a1c1b12de5f3d95"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/cognesy/instructor-contracts/zipball/f4820a4d156278a5f12a8fce4e6716b62bf24c3b",
-                "reference": "f4820a4d156278a5f12a8fce4e6716b62bf24c3b",
+                "url": "https://api.github.com/repos/cognesy/instructor-contracts/zipball/f26825401a48b9e2326351c31a1c1b12de5f3d95",
+                "reference": "f26825401a48b9e2326351c31a1c1b12de5f3d95",
                 "shasum": ""
             },
             "require": {
-                "cognesy/instructor-utils": "^2.14",
+                "cognesy/instructor-utils": "^2.17",
                 "php": "^8.3"
             },
             "require-dev": {
@@ -838,24 +1003,24 @@
                 "issues": "https://github.com/cognesy/instructor-php/issues",
                 "source": "https://github.com/cognesy/instructor-php"
             },
-            "time": "2026-10-08T07:42:11+00:00"
+            "time": "2026-12-31T09:09:46+00:00"
         },
         {
             "name": "cognesy/instructor-events",
-            "version": "v2.14.2",
+            "version": "v2.17.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/cognesy/instructor-events.git",
-                "reference": "4e18d21b37bac896e1e73d358f00ed2e31b2ee1c"
+                "reference": "3c11ace0670b1761a5fb06d2d6bb7ea1151a97a1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/cognesy/instructor-events/zipball/4e18d21b37bac896e1e73d358f00ed2e31b2ee1c",
-                "reference": "4e18d21b37bac896e1e73d358f00ed2e31b2ee1c",
+                "url": "https://api.github.com/repos/cognesy/instructor-events/zipball/3c11ace0670b1761a5fb06d2d6bb7ea1151a97a1",
+                "reference": "3c11ace0670b1761a5fb06d2d6bb7ea1151a97a1",
                 "shasum": ""
             },
             "require": {
-                "cognesy/instructor-utils": "^2.14",
+                "cognesy/instructor-utils": "^2.17",
                 "php": "^8.3",
                 "psr/event-dispatcher": "^1.0"
             },
@@ -890,28 +1055,28 @@
                 "issues": "https://github.com/cognesy/instructor-php/issues",
                 "source": "https://github.com/cognesy/instructor-php"
             },
-            "time": "2026-10-08T07:41:55+00:00"
+            "time": "2026-12-31T09:09:18+00:00"
         },
         {
             "name": "cognesy/instructor-http-client",
-            "version": "v2.14.2",
+            "version": "v2.17.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/cognesy/instructor-http-client.git",
-                "reference": "0722b66da2b34ad5ef69e34313e213934c91cdc6"
+                "reference": "cf2c84dc213f106fe931f232b59fb725e0d3d2ea"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/cognesy/instructor-http-client/zipball/0722b66da2b34ad5ef69e34313e213934c91cdc6",
-                "reference": "0722b66da2b34ad5ef69e34313e213934c91cdc6",
+                "url": "https://api.github.com/repos/cognesy/instructor-http-client/zipball/cf2c84dc213f106fe931f232b59fb725e0d3d2ea",
+                "reference": "cf2c84dc213f106fe931f232b59fb725e0d3d2ea",
                 "shasum": ""
             },
             "require": {
-                "cognesy/instructor-config": "^2.14",
-                "cognesy/instructor-events": "^2.14",
-                "cognesy/instructor-setup": "^2.14",
-                "cognesy/instructor-telemetry": "^2.14",
-                "cognesy/instructor-utils": "^2.14",
+                "cognesy/instructor-config": "^2.17",
+                "cognesy/instructor-events": "^2.17",
+                "cognesy/instructor-setup": "^2.17",
+                "cognesy/instructor-telemetry": "^2.17",
+                "cognesy/instructor-utils": "^2.17",
                 "cognesy/logging": "^2.3",
                 "php": "^8.3"
             },
@@ -946,26 +1111,26 @@
             "description": "Polyglot's unified HTTP connectivity layer",
             "support": {
                 "issues": "https://github.com/cognesy/instructor-http-client/issues",
-                "source": "https://github.com/cognesy/instructor-http-client/tree/v2.14.2"
+                "source": "https://github.com/cognesy/instructor-http-client/tree/v2.17.1"
             },
-            "time": "2026-10-08T07:41:54+00:00"
+            "time": "2026-12-31T09:09:50+00:00"
         },
         {
             "name": "cognesy/instructor-messages",
-            "version": "v2.14.2",
+            "version": "v2.17.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/cognesy/instructor-messages.git",
-                "reference": "c03188129e29222dc60dea02ffafe9fd7e50bd3a"
+                "reference": "4b317e15634939274512bee4cd45afa3321553d8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/cognesy/instructor-messages/zipball/c03188129e29222dc60dea02ffafe9fd7e50bd3a",
-                "reference": "c03188129e29222dc60dea02ffafe9fd7e50bd3a",
+                "url": "https://api.github.com/repos/cognesy/instructor-messages/zipball/4b317e15634939274512bee4cd45afa3321553d8",
+                "reference": "4b317e15634939274512bee4cd45afa3321553d8",
                 "shasum": ""
             },
             "require": {
-                "cognesy/instructor-utils": "^2.14",
+                "cognesy/instructor-utils": "^2.17",
                 "php": "^8.3"
             },
             "require-dev": {
@@ -999,24 +1164,24 @@
                 "issues": "https://github.com/cognesy/instructor-php/issues",
                 "source": "https://github.com/cognesy/instructor-php"
             },
-            "time": "2026-10-08T07:42:00+00:00"
+            "time": "2026-12-31T09:09:42+00:00"
         },
         {
             "name": "cognesy/instructor-metrics",
-            "version": "v2.14.2",
+            "version": "v2.17.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/cognesy/instructor-metrics.git",
-                "reference": "b7181e812c98c385bef1a4bac2652424c51982b6"
+                "reference": "4ae3ed97ddd54e5d204dba7536ab7e81a038adb0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/cognesy/instructor-metrics/zipball/b7181e812c98c385bef1a4bac2652424c51982b6",
-                "reference": "b7181e812c98c385bef1a4bac2652424c51982b6",
+                "url": "https://api.github.com/repos/cognesy/instructor-metrics/zipball/4ae3ed97ddd54e5d204dba7536ab7e81a038adb0",
+                "reference": "4ae3ed97ddd54e5d204dba7536ab7e81a038adb0",
                 "shasum": ""
             },
             "require": {
-                "cognesy/instructor-events": "^2.14",
+                "cognesy/instructor-events": "^2.17",
                 "php": "^8.3",
                 "psr/event-dispatcher": "^1.0",
                 "psr/log": "^3.0"
@@ -1052,24 +1217,24 @@
                 "issues": "https://github.com/cognesy/instructor-php/issues",
                 "source": "https://github.com/cognesy/instructor-php"
             },
-            "time": "2026-10-08T07:41:43+00:00"
+            "time": "2026-12-31T09:09:33+00:00"
         },
         {
             "name": "cognesy/instructor-pipeline",
-            "version": "v2.14.2",
+            "version": "v2.17.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/cognesy/instructor-pipeline.git",
-                "reference": "1fff928764e5d9af337eb467d2173e2be1a335f6"
+                "reference": "4fa226f3e26d7cc8f4ea7f38c1200b9f8882ab15"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/cognesy/instructor-pipeline/zipball/1fff928764e5d9af337eb467d2173e2be1a335f6",
-                "reference": "1fff928764e5d9af337eb467d2173e2be1a335f6",
+                "url": "https://api.github.com/repos/cognesy/instructor-pipeline/zipball/4fa226f3e26d7cc8f4ea7f38c1200b9f8882ab15",
+                "reference": "4fa226f3e26d7cc8f4ea7f38c1200b9f8882ab15",
                 "shasum": ""
             },
             "require": {
-                "cognesy/instructor-utils": "^2.14",
+                "cognesy/instructor-utils": "^2.17",
                 "php": "^8.3",
                 "psr/event-dispatcher": "^1.0"
             },
@@ -1105,31 +1270,31 @@
                 "issues": "https://github.com/cognesy/instructor-php/issues",
                 "source": "https://github.com/cognesy/instructor-php"
             },
-            "time": "2026-10-08T07:41:35+00:00"
+            "time": "2026-12-31T09:09:19+00:00"
         },
         {
             "name": "cognesy/instructor-polyglot",
-            "version": "v2.14.2",
+            "version": "v2.17.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/cognesy/instructor-polyglot.git",
-                "reference": "cf8a2289b203f12da0c33eb85f2266c4b51d639a"
+                "reference": "25fb9fee0cd5a59e5a0789a082a3f76427a73ebf"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/cognesy/instructor-polyglot/zipball/cf8a2289b203f12da0c33eb85f2266c4b51d639a",
-                "reference": "cf8a2289b203f12da0c33eb85f2266c4b51d639a",
+                "url": "https://api.github.com/repos/cognesy/instructor-polyglot/zipball/25fb9fee0cd5a59e5a0789a082a3f76427a73ebf",
+                "reference": "25fb9fee0cd5a59e5a0789a082a3f76427a73ebf",
                 "shasum": ""
             },
             "require": {
-                "cognesy/instructor-config": "^2.14",
-                "cognesy/instructor-events": "^2.14",
-                "cognesy/instructor-http-client": "^2.14",
-                "cognesy/instructor-messages": "^2.14",
-                "cognesy/instructor-metrics": "^2.14",
-                "cognesy/instructor-setup": "^2.14",
-                "cognesy/instructor-telemetry": "^2.14",
-                "cognesy/instructor-utils": "^2.14",
+                "cognesy/instructor-config": "^2.17",
+                "cognesy/instructor-events": "^2.17",
+                "cognesy/instructor-http-client": "^2.17",
+                "cognesy/instructor-messages": "^2.17",
+                "cognesy/instructor-metrics": "^2.17",
+                "cognesy/instructor-setup": "^2.17",
+                "cognesy/instructor-telemetry": "^2.17",
+                "cognesy/instructor-utils": "^2.17",
                 "cognesy/logging": "^2.3",
                 "php": "^8.3"
             },
@@ -1165,27 +1330,27 @@
             "description": "Unified LLM connectivity layer for PHP applications",
             "support": {
                 "issues": "https://github.com/cognesy/instructor-polyglot/issues",
-                "source": "https://github.com/cognesy/instructor-polyglot/tree/v2.14.2"
+                "source": "https://github.com/cognesy/instructor-polyglot/tree/v2.17.1"
             },
-            "time": "2026-11-02T14:36:22+00:00"
+            "time": "2027-01-01T10:41:00+00:00"
         },
         {
             "name": "cognesy/instructor-schema",
-            "version": "v2.14.2",
+            "version": "v2.17.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/cognesy/instructor-schema.git",
-                "reference": "8beafb0bfa58f368f5def3c12ce3ae32d00b7983"
+                "reference": "85fcefcd7ce8c593bb251767f8a49f95f7280ddc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/cognesy/instructor-schema/zipball/8beafb0bfa58f368f5def3c12ce3ae32d00b7983",
-                "reference": "8beafb0bfa58f368f5def3c12ce3ae32d00b7983",
+                "url": "https://api.github.com/repos/cognesy/instructor-schema/zipball/85fcefcd7ce8c593bb251767f8a49f95f7280ddc",
+                "reference": "85fcefcd7ce8c593bb251767f8a49f95f7280ddc",
                 "shasum": ""
             },
             "require": {
-                "cognesy/instructor-contracts": "^2.14",
-                "cognesy/instructor-utils": "^2.14",
+                "cognesy/instructor-contracts": "^2.17",
+                "cognesy/instructor-utils": "^2.17",
                 "php": "^8.3",
                 "phpdocumentor/type-resolver": "^1.8 || ^2.0",
                 "phpstan/phpdoc-parser": "^1.29",
@@ -1224,25 +1389,25 @@
                 "issues": "https://github.com/cognesy/instructor-php/issues",
                 "source": "https://github.com/cognesy/instructor-php"
             },
-            "time": "2026-10-08T07:42:12+00:00"
+            "time": "2026-12-31T09:09:58+00:00"
         },
         {
             "name": "cognesy/instructor-setup",
-            "version": "v2.14.2",
+            "version": "v2.17.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/cognesy/instructor-setup.git",
-                "reference": "a12dcca040b6002de23d4c68d703e30bbcd7acbc"
+                "reference": "6206d71ea4e20a23d07ab48875e5dc9d8a46825e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/cognesy/instructor-setup/zipball/a12dcca040b6002de23d4c68d703e30bbcd7acbc",
-                "reference": "a12dcca040b6002de23d4c68d703e30bbcd7acbc",
+                "url": "https://api.github.com/repos/cognesy/instructor-setup/zipball/6206d71ea4e20a23d07ab48875e5dc9d8a46825e",
+                "reference": "6206d71ea4e20a23d07ab48875e5dc9d8a46825e",
                 "shasum": ""
             },
             "require": {
-                "cognesy/instructor-config": "^2.14",
-                "cognesy/instructor-utils": "^2.14",
+                "cognesy/instructor-config": "^2.17",
+                "cognesy/instructor-utils": "^2.17",
                 "php": "^8.3",
                 "symfony/console": "^7.1",
                 "symfony/filesystem": "^7.1"
@@ -1281,24 +1446,24 @@
                 "issues": "https://github.com/cognesy/instructor-php/issues",
                 "source": "https://github.com/cognesy/instructor-php"
             },
-            "time": "2026-10-08T07:41:36+00:00"
+            "time": "2026-12-31T09:09:22+00:00"
         },
         {
             "name": "cognesy/instructor-stream",
-            "version": "v2.14.2",
+            "version": "v2.17.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/cognesy/instructor-stream.git",
-                "reference": "6d2d5e2440989f46d4c102bf97e22515f68b8b16"
+                "reference": "961ece4e218fe1a389b39b345a5fd0c98c17ff5b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/cognesy/instructor-stream/zipball/6d2d5e2440989f46d4c102bf97e22515f68b8b16",
-                "reference": "6d2d5e2440989f46d4c102bf97e22515f68b8b16",
+                "url": "https://api.github.com/repos/cognesy/instructor-stream/zipball/961ece4e218fe1a389b39b345a5fd0c98c17ff5b",
+                "reference": "961ece4e218fe1a389b39b345a5fd0c98c17ff5b",
                 "shasum": ""
             },
             "require": {
-                "cognesy/instructor-utils": "^2.14",
+                "cognesy/instructor-utils": "^2.17",
                 "php": "^8.3"
             },
             "require-dev": {
@@ -1332,36 +1497,36 @@
                 "issues": "https://github.com/cognesy/instructor-php/issues",
                 "source": "https://github.com/cognesy/instructor-php"
             },
-            "time": "2026-10-08T07:41:35+00:00"
+            "time": "2026-12-31T09:10:01+00:00"
         },
         {
             "name": "cognesy/instructor-struct",
-            "version": "v2.14.2",
+            "version": "v2.17.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/cognesy/instructor-struct.git",
-                "reference": "803653b99d678aa16477accf82ac6b3e3f793852"
+                "reference": "e8fad398cb01d4ee4d468c2a7077b03499cda283"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/cognesy/instructor-struct/zipball/803653b99d678aa16477accf82ac6b3e3f793852",
-                "reference": "803653b99d678aa16477accf82ac6b3e3f793852",
+                "url": "https://api.github.com/repos/cognesy/instructor-struct/zipball/e8fad398cb01d4ee4d468c2a7077b03499cda283",
+                "reference": "e8fad398cb01d4ee4d468c2a7077b03499cda283",
                 "shasum": ""
             },
             "require": {
-                "cognesy/instructor-config": "^2.14",
-                "cognesy/instructor-contracts": "^2.14",
-                "cognesy/instructor-events": "^2.14",
-                "cognesy/instructor-http-client": "^2.14",
-                "cognesy/instructor-messages": "^2.14",
-                "cognesy/instructor-pipeline": "^2.14",
-                "cognesy/instructor-polyglot": "^2.14",
-                "cognesy/instructor-schema": "^2.14",
-                "cognesy/instructor-setup": "^2.14",
-                "cognesy/instructor-stream": "^2.14",
-                "cognesy/instructor-telemetry": "^2.14",
-                "cognesy/instructor-templates": "^2.14",
-                "cognesy/instructor-utils": "^2.14",
+                "cognesy/instructor-config": "^2.17",
+                "cognesy/instructor-contracts": "^2.17",
+                "cognesy/instructor-events": "^2.17",
+                "cognesy/instructor-http-client": "^2.17",
+                "cognesy/instructor-messages": "^2.17",
+                "cognesy/instructor-pipeline": "^2.17",
+                "cognesy/instructor-polyglot": "^2.17",
+                "cognesy/instructor-schema": "^2.17",
+                "cognesy/instructor-setup": "^2.17",
+                "cognesy/instructor-stream": "^2.17",
+                "cognesy/instructor-telemetry": "^2.17",
+                "cognesy/instructor-templates": "^2.17",
+                "cognesy/instructor-utils": "^2.17",
                 "cognesy/logging": "^2.3",
                 "cognesy/xprompt": "^2.8",
                 "ext-ctype": "*",
@@ -1375,7 +1540,7 @@
                 "twig/twig": "^3.0"
             },
             "require-dev": {
-                "cognesy/instructor-dynamic": "^2.14",
+                "cognesy/instructor-dynamic": "^2.17",
                 "icanhazstring/composer-unused": "^0.9.0",
                 "jetbrains/phpstorm-attributes": "^1.2",
                 "maglnet/composer-require-checker": "^4.16",
@@ -1424,26 +1589,26 @@
                 "issues": "https://github.com/cognesy/instructor-php/issues",
                 "source": "https://github.com/cognesy/instructor-php"
             },
-            "time": "2026-10-08T07:41:47+00:00"
+            "time": "2027-01-01T10:40:47+00:00"
         },
         {
             "name": "cognesy/instructor-telemetry",
-            "version": "v2.14.2",
+            "version": "v2.17.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/cognesy/instructor-telemetry.git",
-                "reference": "5f12800799f01943db6e59ded1c7ed3640856e37"
+                "reference": "31b1c08ecc79596fc2f67e8b1f676e4a2c7455ea"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/cognesy/instructor-telemetry/zipball/5f12800799f01943db6e59ded1c7ed3640856e37",
-                "reference": "5f12800799f01943db6e59ded1c7ed3640856e37",
+                "url": "https://api.github.com/repos/cognesy/instructor-telemetry/zipball/31b1c08ecc79596fc2f67e8b1f676e4a2c7455ea",
+                "reference": "31b1c08ecc79596fc2f67e8b1f676e4a2c7455ea",
                 "shasum": ""
             },
             "require": {
-                "cognesy/instructor-events": "^2.14",
-                "cognesy/instructor-metrics": "^2.14",
-                "cognesy/instructor-utils": "^2.14",
+                "cognesy/instructor-events": "^2.17",
+                "cognesy/instructor-metrics": "^2.17",
+                "cognesy/instructor-utils": "^2.17",
                 "php": "^8.3"
             },
             "require-dev": {
@@ -1477,26 +1642,26 @@
                 "issues": "https://github.com/cognesy/instructor-php/issues",
                 "source": "https://github.com/cognesy/instructor-php"
             },
-            "time": "2026-10-08T07:42:06+00:00"
+            "time": "2026-12-31T09:09:32+00:00"
         },
         {
             "name": "cognesy/instructor-templates",
-            "version": "v2.14.2",
+            "version": "v2.17.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/cognesy/instructor-templates.git",
-                "reference": "df8357f77e5a8010da71f6b499ce8db380609f0b"
+                "reference": "6b04c1362c6af3511c4da1343c4b49558e31cc58"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/cognesy/instructor-templates/zipball/df8357f77e5a8010da71f6b499ce8db380609f0b",
-                "reference": "df8357f77e5a8010da71f6b499ce8db380609f0b",
+                "url": "https://api.github.com/repos/cognesy/instructor-templates/zipball/6b04c1362c6af3511c4da1343c4b49558e31cc58",
+                "reference": "6b04c1362c6af3511c4da1343c4b49558e31cc58",
                 "shasum": ""
             },
             "require": {
-                "cognesy/instructor-config": "^2.14",
-                "cognesy/instructor-messages": "^2.14",
-                "cognesy/instructor-utils": "^2.14",
+                "cognesy/instructor-config": "^2.17",
+                "cognesy/instructor-messages": "^2.17",
+                "cognesy/instructor-utils": "^2.17",
                 "php": "^8.3"
             },
             "require-dev": {
@@ -1536,11 +1701,11 @@
                 "issues": "https://github.com/cognesy/instructor-php/issues",
                 "source": "https://github.com/cognesy/instructor-php"
             },
-            "time": "2026-10-08T07:42:05+00:00"
+            "time": "2026-12-31T09:09:43+00:00"
         },
         {
             "name": "cognesy/instructor-utils",
-            "version": "v2.14.2",
+            "version": "v2.17.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/cognesy/instructor-utils.git",
@@ -1607,21 +1772,21 @@
         },
         {
             "name": "cognesy/logging",
-            "version": "v2.14.2",
+            "version": "v2.17.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/cognesy/instructor-logging.git",
-                "reference": "82a8298836099c71cc9f0691afdef51bdbd90525"
+                "reference": "f61d5848d1ab553785852fc510190ddfd12e661e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/cognesy/instructor-logging/zipball/82a8298836099c71cc9f0691afdef51bdbd90525",
-                "reference": "82a8298836099c71cc9f0691afdef51bdbd90525",
+                "url": "https://api.github.com/repos/cognesy/instructor-logging/zipball/f61d5848d1ab553785852fc510190ddfd12e661e",
+                "reference": "f61d5848d1ab553785852fc510190ddfd12e661e",
                 "shasum": ""
             },
             "require": {
-                "cognesy/instructor-config": "^2.14",
-                "cognesy/instructor-events": "^2.14",
+                "cognesy/instructor-config": "^2.17",
+                "cognesy/instructor-events": "^2.17",
                 "php": "^8.3",
                 "psr/log": "^3.0"
             },
@@ -1662,25 +1827,25 @@
                 "issues": "https://github.com/cognesy/instructor-php/issues",
                 "source": "https://github.com/cognesy/instructor-php"
             },
-            "time": "2026-10-08T07:42:09+00:00"
+            "time": "2026-12-31T09:09:40+00:00"
         },
         {
             "name": "cognesy/xprompt",
-            "version": "v2.14.2",
+            "version": "v2.17.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/cognesy/xprompt-php.git",
-                "reference": "60a28ec0ea9de537b9b12d687314488bafae4232"
+                "reference": "e3341293bb07fcb573a7fd398c95a7ba285cdf4e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/cognesy/xprompt-php/zipball/60a28ec0ea9de537b9b12d687314488bafae4232",
-                "reference": "60a28ec0ea9de537b9b12d687314488bafae4232",
+                "url": "https://api.github.com/repos/cognesy/xprompt-php/zipball/e3341293bb07fcb573a7fd398c95a7ba285cdf4e",
+                "reference": "e3341293bb07fcb573a7fd398c95a7ba285cdf4e",
                 "shasum": ""
             },
             "require": {
-                "cognesy/instructor-templates": "^2.14",
-                "cognesy/instructor-utils": "^2.14",
+                "cognesy/instructor-templates": "^2.17",
+                "cognesy/instructor-utils": "^2.17",
                 "php": "^8.3"
             },
             "require-dev": {
@@ -1714,7 +1879,152 @@
                 "issues": "https://github.com/cognesy/instructor-php/issues",
                 "source": "https://github.com/cognesy/instructor-php"
             },
-            "time": "2026-10-08T07:42:08+00:00"
+            "time": "2026-12-31T09:09:49+00:00"
+        },
+        {
+            "name": "composer/class-map-generator",
+            "version": "1.9.2",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/composer/class-map-generator.git",
+                "reference": "f94b5ff2f0f70221317dbd375fee6462b179893d"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/composer/class-map-generator/zipball/f94b5ff2f0f70221317dbd375fee6462b179893d",
+                "reference": "f94b5ff2f0f70221317dbd375fee6462b179893d",
+                "shasum": ""
+            },
+            "require": {
+                "composer/pcre": "^2.1 || ^3.1",
+                "php": "^7.2 || ^8.0",
+                "symfony/finder": "^4.4 || ^5.3 || ^6 || ^7 || ^8"
+            },
+            "require-dev": {
+                "phpstan/phpstan": "^1.12 || ^2",
+                "phpstan/phpstan-deprecation-rules": "^1 || ^2",
+                "phpstan/phpstan-phpunit": "^1 || ^2",
+                "phpstan/phpstan-strict-rules": "^1.1 || ^2",
+                "phpunit/phpunit": "^8",
+                "symfony/filesystem": "^5.4 || ^6 || ^7 || ^8"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-main": "1.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Composer\\ClassMapGenerator\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Jordi Boggiano",
+                    "email": "j.boggiano@seld.be",
+                    "homepage": "https://seld.be"
+                }
+            ],
+            "description": "Utilities to scan PHP code and generate class maps.",
+            "keywords": [
+                "classmap"
+            ],
+            "support": {
+                "issues": "https://github.com/composer/class-map-generator/issues",
+                "source": "https://github.com/composer/class-map-generator/tree/1.9.2"
+            },
+            "funding": [
+                {
+                    "url": "https://packagist.com",
+                    "type": "custom"
+                },
+                {
+                    "url": "https://github.com/composer",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-12-20T13:29:42+00:00"
+        },
+        {
+            "name": "composer/pcre",
+            "version": "3.4.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/composer/pcre.git",
+                "reference": "d5a341b3fb61f3001970940afb1d332968a183ed"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/composer/pcre/zipball/d5a341b3fb61f3001970940afb1d332968a183ed",
+                "reference": "d5a341b3fb61f3001970940afb1d332968a183ed",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^7.4 || ^8.0"
+            },
+            "conflict": {
+                "phpstan/phpstan": "<2.2.2"
+            },
+            "require-dev": {
+                "phpstan/phpstan": "^2",
+                "phpstan/phpstan-deprecation-rules": "^2",
+                "phpstan/phpstan-strict-rules": "^2",
+                "phpunit/phpunit": "^9"
+            },
+            "type": "library",
+            "extra": {
+                "phpstan": {
+                    "includes": [
+                        "extension.neon"
+                    ]
+                },
+                "branch-alias": {
+                    "dev-main": "3.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Composer\\Pcre\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Jordi Boggiano",
+                    "email": "j.boggiano@seld.be",
+                    "homepage": "http://seld.be"
+                }
+            ],
+            "description": "PCRE wrapping library that offers type-safe preg_* replacements.",
+            "keywords": [
+                "PCRE",
+                "preg",
+                "regex",
+                "regular expression"
+            ],
+            "support": {
+                "issues": "https://github.com/composer/pcre/issues",
+                "source": "https://github.com/composer/pcre/tree/3.4.0"
+            },
+            "funding": [
+                {
+                    "url": "https://packagist.com",
+                    "type": "custom"
+                },
+                {
+                    "url": "https://github.com/composer",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-06-07T11:47:49+00:00"
         },
         {
             "name": "danharrin/date-format-converter",
@@ -2554,31 +2864,27 @@
         },
         {
             "name": "filament/actions",
-            "version": "v3.3.62",
+            "version": "v4.17.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/filamentphp/actions.git",
-                "reference": "14291ca7fffa1b7735858b6daf07ada73d736466"
+                "reference": "20ea7eb3ab5992bc1bbc319353e4a1724cf0d94a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/filamentphp/actions/zipball/14291ca7fffa1b7735858b6daf07ada73d736466",
-                "reference": "14291ca7fffa1b7735858b6daf07ada73d736466",
+                "url": "https://api.github.com/repos/filamentphp/actions/zipball/20ea7eb3ab5992bc1bbc319353e4a1724cf0d94a",
+                "reference": "20ea7eb3ab5992bc1bbc319353e4a1724cf0d94a",
                 "shasum": ""
             },
             "require": {
-                "anourvalar/eloquent-serialize": "^1.2",
+                "anourvalar/eloquent-serialize": "^1.3.6",
                 "filament/forms": "self.version",
                 "filament/infolists": "self.version",
                 "filament/notifications": "self.version",
                 "filament/support": "self.version",
-                "illuminate/contracts": "^10.45|^11.0|^12.0|^13.0",
-                "illuminate/database": "^10.45|^11.0|^12.0|^13.0",
-                "illuminate/support": "^10.45|^11.0|^12.0|^13.0",
-                "league/csv": "^9.16",
+                "league/csv": "^9.27",
                 "openspout/openspout": "^4.23",
-                "php": "^8.1",
-                "spatie/laravel-package-tools": "^1.9"
+                "php": "^8.2"
             },
             "type": "library",
             "extra": {
@@ -2597,50 +2903,42 @@
             "license": [
                 "MIT"
             ],
-            "description": "Easily add beautiful action modals to any Livewire component.",
+            "description": "Encapsulate user interactions and business logic in reusable actions for Livewire.",
             "homepage": "https://github.com/filamentphp/filament",
             "support": {
                 "issues": "https://github.com/filamentphp/filament/issues",
                 "source": "https://github.com/filamentphp/filament"
             },
-            "time": "2026-11-28T21:45:03+00:00"
+            "time": "2026-12-18T12:04:59+00:00"
         },
         {
             "name": "filament/filament",
-            "version": "v3.3.62",
+            "version": "v4.17.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/filamentphp/panels.git",
-                "reference": "751f805ad8ef480002b103c314c3ddf6c308f7a8"
+                "reference": "32cef4afb4feaa898b08edfe2a440f7cc9dd6af5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/filamentphp/panels/zipball/751f805ad8ef480002b103c314c3ddf6c308f7a8",
-                "reference": "751f805ad8ef480002b103c314c3ddf6c308f7a8",
+                "url": "https://api.github.com/repos/filamentphp/panels/zipball/32cef4afb4feaa898b08edfe2a440f7cc9dd6af5",
+                "reference": "32cef4afb4feaa898b08edfe2a440f7cc9dd6af5",
                 "shasum": ""
             },
             "require": {
-                "danharrin/livewire-rate-limiting": "^0.3|^1.0|^2.0",
+                "chillerlan/php-qrcode": "^5.0",
+                "composer-runtime-api": "^2.1",
                 "filament/actions": "self.version",
                 "filament/forms": "self.version",
                 "filament/infolists": "self.version",
                 "filament/notifications": "self.version",
+                "filament/schemas": "self.version",
                 "filament/support": "self.version",
                 "filament/tables": "self.version",
                 "filament/widgets": "self.version",
-                "illuminate/auth": "^10.45|^11.0|^12.0|^13.0",
-                "illuminate/console": "^10.45|^11.0|^12.0|^13.0",
-                "illuminate/contracts": "^10.45|^11.0|^12.0|^13.0",
-                "illuminate/cookie": "^10.45|^11.0|^12.0|^13.0",
-                "illuminate/database": "^10.45|^11.0|^12.0|^13.0",
-                "illuminate/http": "^10.45|^11.0|^12.0|^13.0",
-                "illuminate/routing": "^10.45|^11.0|^12.0|^13.0",
-                "illuminate/session": "^10.45|^11.0|^12.0|^13.0",
-                "illuminate/support": "^10.45|^11.0|^12.0|^13.0",
-                "illuminate/view": "^10.45|^11.0|^12.0|^13.0",
-                "livewire/livewire": "^3.8.12",
-                "php": "^8.1",
-                "spatie/laravel-package-tools": "^1.9"
+                "php": "^8.2",
+                "pragmarx/google2fa": "^8.0|^9.0",
+                "pragmarx/google2fa-qrcode": "^3.0|^4.0"
             },
             "type": "library",
             "extra": {
@@ -2663,41 +2961,38 @@
             "license": [
                 "MIT"
             ],
-            "description": "A collection of full-stack components for accelerated Laravel app development.",
+            "description": "An open-source framework for building polished, maintainable business software with Laravel.",
             "homepage": "https://github.com/filamentphp/filament",
             "support": {
                 "issues": "https://github.com/filamentphp/filament/issues",
                 "source": "https://github.com/filamentphp/filament"
             },
-            "time": "2026-12-12T12:59:36+00:00"
+            "time": "2026-12-18T12:00:27+00:00"
         },
         {
             "name": "filament/forms",
-            "version": "v3.3.62",
+            "version": "v4.17.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/filamentphp/forms.git",
-                "reference": "bb2df090b9b634e1b743910b7ab15e43cfd67213"
+                "reference": "d6a0de36b8baccdefbdb7d5487947003597df7f7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/filamentphp/forms/zipball/bb2df090b9b634e1b743910b7ab15e43cfd67213",
-                "reference": "bb2df090b9b634e1b743910b7ab15e43cfd67213",
+                "url": "https://api.github.com/repos/filamentphp/forms/zipball/d6a0de36b8baccdefbdb7d5487947003597df7f7",
+                "reference": "d6a0de36b8baccdefbdb7d5487947003597df7f7",
                 "shasum": ""
             },
             "require": {
                 "danharrin/date-format-converter": "^0.3",
                 "filament/actions": "self.version",
+                "filament/schemas": "self.version",
                 "filament/support": "self.version",
-                "illuminate/console": "^10.45|^11.0|^12.0|^13.0",
-                "illuminate/contracts": "^10.45|^11.0|^12.0|^13.0",
-                "illuminate/database": "^10.45|^11.0|^12.0|^13.0",
-                "illuminate/filesystem": "^10.45|^11.0|^12.0|^13.0",
-                "illuminate/support": "^10.45|^11.0|^12.0|^13.0",
-                "illuminate/validation": "^10.45|^11.0|^12.0|^13.0",
-                "illuminate/view": "^10.45|^11.0|^12.0|^13.0",
-                "php": "^8.1",
-                "spatie/laravel-package-tools": "^1.9"
+                "php": "^8.2",
+                "ueberdosis/tiptap-php": "^2.2.1"
+            },
+            "suggest": {
+                "fakerphp/faker": "Required to generate fake rich content and Markdown."
             },
             "type": "library",
             "extra": {
@@ -2719,39 +3014,33 @@
             "license": [
                 "MIT"
             ],
-            "description": "Easily add beautiful forms to any Livewire component.",
+            "description": "Build reactive forms with reusable fields and validation for Livewire.",
             "homepage": "https://github.com/filamentphp/filament",
             "support": {
                 "issues": "https://github.com/filamentphp/filament/issues",
                 "source": "https://github.com/filamentphp/filament"
             },
-            "time": "2026-12-12T12:59:17+00:00"
+            "time": "2026-12-18T11:56:28+00:00"
         },
         {
             "name": "filament/infolists",
-            "version": "v3.3.62",
+            "version": "v4.17.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/filamentphp/infolists.git",
-                "reference": "acd79fd10543f5f5d8eb8d51ed6f3a47703cf0d0"
+                "reference": "9c2b2fb9eb00082189427147fb0cabebb470116d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/filamentphp/infolists/zipball/acd79fd10543f5f5d8eb8d51ed6f3a47703cf0d0",
-                "reference": "acd79fd10543f5f5d8eb8d51ed6f3a47703cf0d0",
+                "url": "https://api.github.com/repos/filamentphp/infolists/zipball/9c2b2fb9eb00082189427147fb0cabebb470116d",
+                "reference": "9c2b2fb9eb00082189427147fb0cabebb470116d",
                 "shasum": ""
             },
             "require": {
                 "filament/actions": "self.version",
+                "filament/schemas": "self.version",
                 "filament/support": "self.version",
-                "illuminate/console": "^10.45|^11.0|^12.0|^13.0",
-                "illuminate/contracts": "^10.45|^11.0|^12.0|^13.0",
-                "illuminate/database": "^10.45|^11.0|^12.0|^13.0",
-                "illuminate/filesystem": "^10.45|^11.0|^12.0|^13.0",
-                "illuminate/support": "^10.45|^11.0|^12.0|^13.0",
-                "illuminate/view": "^10.45|^11.0|^12.0|^13.0",
-                "php": "^8.1",
-                "spatie/laravel-package-tools": "^1.9"
+                "php": "^8.2"
             },
             "type": "library",
             "extra": {
@@ -2770,37 +3059,32 @@
             "license": [
                 "MIT"
             ],
-            "description": "Easily add beautiful read-only infolists to any Livewire component.",
+            "description": "Display read-only information with reusable entries and layouts for Livewire.",
             "homepage": "https://github.com/filamentphp/filament",
             "support": {
                 "issues": "https://github.com/filamentphp/filament/issues",
                 "source": "https://github.com/filamentphp/filament"
             },
-            "time": "2026-11-28T21:45:08+00:00"
+            "time": "2026-12-18T12:03:12+00:00"
         },
         {
             "name": "filament/notifications",
-            "version": "v3.3.62",
+            "version": "v4.17.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/filamentphp/notifications.git",
-                "reference": "e0efc7b2b3192d9f41e0f7290271f9ae322d7794"
+                "reference": "aaf3cc89cff45a5fc636ccacb473909387515201"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/filamentphp/notifications/zipball/e0efc7b2b3192d9f41e0f7290271f9ae322d7794",
-                "reference": "e0efc7b2b3192d9f41e0f7290271f9ae322d7794",
+                "url": "https://api.github.com/repos/filamentphp/notifications/zipball/aaf3cc89cff45a5fc636ccacb473909387515201",
+                "reference": "aaf3cc89cff45a5fc636ccacb473909387515201",
                 "shasum": ""
             },
             "require": {
                 "filament/actions": "self.version",
                 "filament/support": "self.version",
-                "illuminate/contracts": "^10.45|^11.0|^12.0|^13.0",
-                "illuminate/filesystem": "^10.45|^11.0|^12.0|^13.0",
-                "illuminate/notifications": "^10.45|^11.0|^12.0|^13.0",
-                "illuminate/support": "^10.45|^11.0|^12.0|^13.0",
-                "php": "^8.1",
-                "spatie/laravel-package-tools": "^1.9"
+                "php": "^8.2"
             },
             "type": "library",
             "extra": {
@@ -2812,7 +3096,7 @@
             },
             "autoload": {
                 "files": [
-                    "src/Testing/Autoload.php"
+                    "src/Testing/helpers.php"
                 ],
                 "psr-4": {
                     "Filament\\Notifications\\": "src"
@@ -2822,44 +3106,137 @@
             "license": [
                 "MIT"
             ],
-            "description": "Easily add beautiful notifications to any Livewire app.",
+            "description": "Send in-app, database, and broadcast notifications with Livewire.",
             "homepage": "https://github.com/filamentphp/filament",
             "support": {
                 "issues": "https://github.com/filamentphp/filament/issues",
                 "source": "https://github.com/filamentphp/filament"
             },
-            "time": "2026-11-28T21:45:00+00:00"
+            "time": "2026-12-18T12:05:27+00:00"
         },
         {
-            "name": "filament/support",
-            "version": "v3.3.62",
+            "name": "filament/query-builder",
+            "version": "v4.17.7",
             "source": {
                 "type": "git",
-                "url": "https://github.com/filamentphp/support.git",
-                "reference": "83dadbcd773a84c46ce9e5d6a07ce6ca2bbe670f"
+                "url": "https://github.com/filamentphp/query-builder.git",
+                "reference": "bcd0ef1fb99af91c0385a6fa286775d786df1e16"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/filamentphp/support/zipball/83dadbcd773a84c46ce9e5d6a07ce6ca2bbe670f",
-                "reference": "83dadbcd773a84c46ce9e5d6a07ce6ca2bbe670f",
+                "url": "https://api.github.com/repos/filamentphp/query-builder/zipball/bcd0ef1fb99af91c0385a6fa286775d786df1e16",
+                "reference": "bcd0ef1fb99af91c0385a6fa286775d786df1e16",
+                "shasum": ""
+            },
+            "require": {
+                "filament/actions": "self.version",
+                "filament/forms": "self.version",
+                "filament/schemas": "self.version",
+                "filament/support": "self.version",
+                "php": "^8.2"
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "Filament\\QueryBuilder\\QueryBuilderServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Filament\\QueryBuilder\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "A powerful query builder component for Filament.",
+            "homepage": "https://github.com/filamentphp/filament",
+            "support": {
+                "issues": "https://github.com/filamentphp/filament/issues",
+                "source": "https://github.com/filamentphp/filament"
+            },
+            "time": "2026-12-18T12:03:49+00:00"
+        },
+        {
+            "name": "filament/schemas",
+            "version": "v4.17.7",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/filamentphp/schemas.git",
+                "reference": "085ef3b4ae2372ebfb3c53eebdb9e16269c852a7"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/filamentphp/schemas/zipball/085ef3b4ae2372ebfb3c53eebdb9e16269c852a7",
+                "reference": "085ef3b4ae2372ebfb3c53eebdb9e16269c852a7",
+                "shasum": ""
+            },
+            "require": {
+                "danharrin/date-format-converter": "^0.3",
+                "filament/actions": "self.version",
+                "filament/support": "self.version",
+                "php": "^8.2"
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "Filament\\Schemas\\SchemasServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Filament\\Schemas\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "Compose interfaces with reusable schema and layout components for Livewire.",
+            "homepage": "https://github.com/filamentphp/filament",
+            "support": {
+                "issues": "https://github.com/filamentphp/filament/issues",
+                "source": "https://github.com/filamentphp/filament"
+            },
+            "time": "2026-12-18T11:56:05+00:00"
+        },
+        {
+            "name": "filament/support",
+            "version": "v4.17.7",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/filamentphp/support.git",
+                "reference": "3d15de130804a6f3780f698144e3b1e69de2f91c"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/filamentphp/support/zipball/3d15de130804a6f3780f698144e3b1e69de2f91c",
+                "reference": "3d15de130804a6f3780f698144e3b1e69de2f91c",
                 "shasum": ""
             },
             "require": {
                 "blade-ui-kit/blade-heroicons": "^2.5",
-                "doctrine/dbal": "^3.2|^4.0",
+                "composer-runtime-api": "^2.1",
+                "composer/class-map-generator": "^1.6",
+                "danharrin/livewire-rate-limiting": "^2.0",
                 "ext-intl": "*",
-                "illuminate/contracts": "^10.45|^11.0|^12.0|^13.0",
-                "illuminate/support": "^10.45|^11.0|^12.0|^13.0",
-                "illuminate/view": "^10.45|^11.0|^12.0|^13.0",
-                "kirschbaum-development/eloquent-power-joins": "^3.0|^4.0",
+                "illuminate/contracts": "^11.28|^12.0|^13.0",
+                "kirschbaum-development/eloquent-power-joins": "^4.0",
+                "league/flysystem": "^3.0",
+                "league/uri-components": "^7.0",
                 "livewire/livewire": "^3.8.12",
-                "php": "^8.1",
-                "ryangjchandler/blade-capture-directive": "^0.2|^0.3|^1.0",
-                "spatie/color": "^1.5",
-                "spatie/invade": "^1.0|^2.0",
+                "nette/php-generator": "^4.0",
+                "php": "^8.2",
+                "ryangjchandler/blade-capture-directive": "^1.0",
+                "spatie/invade": "^2.0",
                 "spatie/laravel-package-tools": "^1.9",
-                "symfony/console": "^6.0|^7.0",
-                "symfony/html-sanitizer": "^6.1|^7.0"
+                "symfony/console": "^7.0|^8.0",
+                "symfony/html-sanitizer": "^7.4.24|^8.1.12"
             },
             "type": "library",
             "extra": {
@@ -2887,34 +3264,28 @@
                 "issues": "https://github.com/filamentphp/filament/issues",
                 "source": "https://github.com/filamentphp/filament"
             },
-            "time": "2026-12-06T12:47:40+00:00"
+            "time": "2026-12-18T12:02:41+00:00"
         },
         {
             "name": "filament/tables",
-            "version": "v3.3.62",
+            "version": "v4.17.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/filamentphp/tables.git",
-                "reference": "c41c0f496e1ea9cec3b08baf629315e252d5d08f"
+                "reference": "530d695b2990841a08f4132e4bdf8dd3cbdc6b23"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/filamentphp/tables/zipball/c41c0f496e1ea9cec3b08baf629315e252d5d08f",
-                "reference": "c41c0f496e1ea9cec3b08baf629315e252d5d08f",
+                "url": "https://api.github.com/repos/filamentphp/tables/zipball/530d695b2990841a08f4132e4bdf8dd3cbdc6b23",
+                "reference": "530d695b2990841a08f4132e4bdf8dd3cbdc6b23",
                 "shasum": ""
             },
             "require": {
                 "filament/actions": "self.version",
                 "filament/forms": "self.version",
+                "filament/query-builder": "self.version",
                 "filament/support": "self.version",
-                "illuminate/console": "^10.45|^11.0|^12.0|^13.0",
-                "illuminate/contracts": "^10.45|^11.0|^12.0|^13.0",
-                "illuminate/database": "^10.45|^11.0|^12.0|^13.0",
-                "illuminate/filesystem": "^10.45|^11.0|^12.0|^13.0",
-                "illuminate/support": "^10.45|^11.0|^12.0|^13.0",
-                "illuminate/view": "^10.45|^11.0|^12.0|^13.0",
-                "php": "^8.1",
-                "spatie/laravel-package-tools": "^1.9"
+                "php": "^8.2"
             },
             "type": "library",
             "extra": {
@@ -2933,32 +3304,32 @@
             "license": [
                 "MIT"
             ],
-            "description": "Easily add beautiful tables to any Livewire component.",
+            "description": "Build interactive tables with filtering, sorting, actions, and pagination for Livewire.",
             "homepage": "https://github.com/filamentphp/filament",
             "support": {
                 "issues": "https://github.com/filamentphp/filament/issues",
                 "source": "https://github.com/filamentphp/filament"
             },
-            "time": "2026-12-06T12:48:10+00:00"
+            "time": "2026-12-18T11:57:56+00:00"
         },
         {
             "name": "filament/widgets",
-            "version": "v3.3.62",
+            "version": "v4.17.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/filamentphp/widgets.git",
-                "reference": "2c9ae795071fb615913d0f293d78369fc92de4e6"
+                "reference": "facbc179edfef034387622e17a592b9080150021"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/filamentphp/widgets/zipball/2c9ae795071fb615913d0f293d78369fc92de4e6",
-                "reference": "2c9ae795071fb615913d0f293d78369fc92de4e6",
+                "url": "https://api.github.com/repos/filamentphp/widgets/zipball/facbc179edfef034387622e17a592b9080150021",
+                "reference": "facbc179edfef034387622e17a592b9080150021",
                 "shasum": ""
             },
             "require": {
+                "filament/schemas": "self.version",
                 "filament/support": "self.version",
-                "php": "^8.1",
-                "spatie/laravel-package-tools": "^1.9"
+                "php": "^8.2"
             },
             "type": "library",
             "extra": {
@@ -2977,13 +3348,13 @@
             "license": [
                 "MIT"
             ],
-            "description": "Easily add beautiful dashboard widgets to any Livewire component.",
+            "description": "Build dashboards with charts, statistics, tables, and custom Livewire widgets.",
             "homepage": "https://github.com/filamentphp/filament",
             "support": {
                 "issues": "https://github.com/filamentphp/filament/issues",
                 "source": "https://github.com/filamentphp/filament"
             },
-            "time": "2026-10-12T16:39:30+00:00"
+            "time": "2026-12-18T12:06:08+00:00"
         },
         {
             "name": "fruitcake/php-cors",
@@ -5198,6 +5569,91 @@
             "time": "2026-11-28T14:19:41+00:00"
         },
         {
+            "name": "league/uri-components",
+            "version": "7.10.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/thephpleague/uri-components.git",
+                "reference": "6d9a5f3b6e522cdc249f8e70e583875631c46766"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/thephpleague/uri-components/zipball/6d9a5f3b6e522cdc249f8e70e583875631c46766",
+                "reference": "6d9a5f3b6e522cdc249f8e70e583875631c46766",
+                "shasum": ""
+            },
+            "require": {
+                "league/uri": "^7.10.1",
+                "php": "^8.1"
+            },
+            "suggest": {
+                "ext-bcmath": "to improve IPV4 host parsing",
+                "ext-fileinfo": "to create Data URI from file contennts",
+                "ext-gmp": "to improve IPV4 host parsing",
+                "ext-intl": "to handle IDN host with the best performance",
+                "ext-mbstring": "to use the sorting algorithm for Query parameter",
+                "jeremykendall/php-domain-parser": "to further parse the URI host and resolve its Public Suffix and Top Level Domain",
+                "league/uri-polyfill": "to backport the PHP URI extension for older versions of PHP",
+                "php-64bit": "to improve IPV4 host parsing",
+                "rowbot/url": "to handle URLs using the WHATWG URL Living Standard specification",
+                "symfony/polyfill-intl-idn": "to handle IDN host via the Symfony polyfill if ext-intl is not present",
+                "symfony/polyfill-mbstring": "to handle query sorting if ext-mbstring is not present"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "7.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "League\\Uri\\": ""
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Ignace Nyamagana Butera",
+                    "email": "nyamsprod@gmail.com",
+                    "homepage": "https://nyamsprod.com"
+                }
+            ],
+            "description": "URI components manipulation library",
+            "homepage": "http://uri.thephpleague.com",
+            "keywords": [
+                "authority",
+                "components",
+                "fragment",
+                "host",
+                "middleware",
+                "modifier",
+                "path",
+                "port",
+                "query",
+                "rfc3986",
+                "scheme",
+                "uri",
+                "url",
+                "userinfo"
+            ],
+            "support": {
+                "docs": "https://uri.thephpleague.com",
+                "forum": "https://thephpleague.slack.com",
+                "issues": "https://github.com/thephpleague/uri-src/issues",
+                "source": "https://github.com/thephpleague/uri-components/tree/7.10.1"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/nyamsprod",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-11-28T14:19:41+00:00"
+        },
+        {
             "name": "league/uri-interfaces",
             "version": "7.10.1",
             "source": {
@@ -5697,6 +6153,78 @@
             "time": "2026-12-26T11:48:04+00:00"
         },
         {
+            "name": "nette/php-generator",
+            "version": "v4.2.7",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/nette/php-generator.git",
+                "reference": "0af52e45f94ed9513fef5dae030e306bfbe4a713"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/nette/php-generator/zipball/0af52e45f94ed9513fef5dae030e306bfbe4a713",
+                "reference": "0af52e45f94ed9513fef5dae030e306bfbe4a713",
+                "shasum": ""
+            },
+            "require": {
+                "ext-tokenizer": "*",
+                "nette/utils": "^4.0.6",
+                "php": "8.1 - 8.6"
+            },
+            "require-dev": {
+                "jetbrains/phpstorm-attributes": "^1.2",
+                "nette/phpstan-rules": "^1.0",
+                "nette/tester": "^2.6",
+                "nikic/php-parser": "^5.0",
+                "phpstan/extension-installer": "^1.4@stable",
+                "phpstan/phpstan": "^2.1.40@stable",
+                "tracy/tracy": "^2.8"
+            },
+            "suggest": {
+                "nikic/php-parser": "to use ClassType::from(withBodies: true) & ClassType::fromCode()"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "4.2-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Nette\\": "src"
+                },
+                "classmap": [
+                    "src/"
+                ]
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "BSD-3-Clause",
+                "GPL-2.0-only",
+                "GPL-3.0-only"
+            ],
+            "authors": [
+                {
+                    "name": "David Grudl",
+                    "homepage": "https://davidgrudl.com"
+                }
+            ],
+            "description": "🐘 Nette PHP Generator: generates PHP code from objects. Classes, enums, functions and whole files, with namespaces resolved for you, and always up to date with the latest PHP.",
+            "homepage": "https://doc.nette.org/php-generator",
+            "keywords": [
+                "code generation",
+                "code generator",
+                "codegen",
+                "nette",
+                "scaffolding"
+            ],
+            "support": {
+                "issues": "https://github.com/nette/php-generator/issues",
+                "source": "https://github.com/nette/php-generator/tree/v4.2.7"
+            },
+            "time": "2026-12-29T10:25:57+00:00"
+        },
+        {
             "name": "nette/schema",
             "version": "v1.4.0",
             "source": {
@@ -5849,16 +6377,16 @@
         },
         {
             "name": "nikic/php-parser",
-            "version": "v5.9.0",
+            "version": "v5.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nikic/PHP-Parser.git",
-                "reference": "9e33da9553fe7786f0962b35f4e4ecf01be89def"
+                "reference": "95d3450d7b8421795182fb4e310aa3c949423fa7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nikic/PHP-Parser/zipball/9e33da9553fe7786f0962b35f4e4ecf01be89def",
-                "reference": "9e33da9553fe7786f0962b35f4e4ecf01be89def",
+                "url": "https://api.github.com/repos/nikic/PHP-Parser/zipball/95d3450d7b8421795182fb4e310aa3c949423fa7",
+                "reference": "95d3450d7b8421795182fb4e310aa3c949423fa7",
                 "shasum": ""
             },
             "require": {
@@ -5900,9 +6428,9 @@
             ],
             "support": {
                 "issues": "https://github.com/nikic/PHP-Parser/issues",
-                "source": "https://github.com/nikic/PHP-Parser/tree/v5.9.0"
+                "source": "https://github.com/nikic/PHP-Parser/tree/v5.10.0"
             },
-            "time": "2026-09-13T18:51:52+00:00"
+            "time": "2026-11-28T17:47:43+00:00"
         },
         {
             "name": "nunomaduro/termwind",
@@ -6518,6 +7046,74 @@
                 "source": "https://github.com/antonioribeiro/google2fa"
             },
             "time": "2026-08-15T13:22:01+00:00"
+        },
+        {
+            "name": "pragmarx/google2fa-qrcode",
+            "version": "v4.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/antonioribeiro/google2fa-qrcode.git",
+                "reference": "16159f84fa0838c276f35d46de57fd90dfbb385c"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/antonioribeiro/google2fa-qrcode/zipball/16159f84fa0838c276f35d46de57fd90dfbb385c",
+                "reference": "16159f84fa0838c276f35d46de57fd90dfbb385c",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^8.1",
+                "pragmarx/google2fa": "^8.0|^9.0"
+            },
+            "require-dev": {
+                "bacon/bacon-qr-code": "^2.0|^3.0",
+                "chillerlan/php-qrcode": "^5.0|^6.0",
+                "khanamiryan/qrcode-detector-decoder": "^1.0",
+                "phpstan/phpstan": "^2.0",
+                "phpunit/phpunit": "~9|~10|~11|~12|~13"
+            },
+            "suggest": {
+                "bacon/bacon-qr-code": "For QR Code generation, requires imagick",
+                "chillerlan/php-qrcode": "For QR Code generation"
+            },
+            "type": "library",
+            "extra": {
+                "component": "package",
+                "branch-alias": {
+                    "dev-master": "1.0-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "PragmaRX\\Google2FAQRCode\\": "src/",
+                    "PragmaRX\\Google2FAQRCode\\Tests\\": "tests/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Antonio Carlos Ribeiro",
+                    "email": "acr@antoniocarlosribeiro.com",
+                    "role": "Creator & Designer"
+                }
+            ],
+            "description": "QR Code package for Google2FA",
+            "keywords": [
+                "2fa",
+                "Authentication",
+                "Two Factor Authentication",
+                "google2fa",
+                "qr code",
+                "qrcode"
+            ],
+            "support": {
+                "issues": "https://github.com/antonioribeiro/google2fa-qrcode/issues",
+                "source": "https://github.com/antonioribeiro/google2fa-qrcode/tree/v4.0.0"
+            },
+            "time": "2026-05-08T19:24:44+00:00"
         },
         {
             "name": "psr/cache",
@@ -7413,63 +8009,82 @@
             "time": "2026-09-20T15:02:00+00:00"
         },
         {
-            "name": "spatie/color",
-            "version": "1.8.0",
+            "name": "scrivo/highlight.php",
+            "version": "v9.18.1.10",
             "source": {
                 "type": "git",
-                "url": "https://github.com/spatie/color.git",
-                "reference": "142af7fec069a420babea80a5412eb2f646dcd8c"
+                "url": "https://github.com/scrivo/highlight.php.git",
+                "reference": "850f4b44697a2552e892ffe71490ba2733c2fc6e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/spatie/color/zipball/142af7fec069a420babea80a5412eb2f646dcd8c",
-                "reference": "142af7fec069a420babea80a5412eb2f646dcd8c",
+                "url": "https://api.github.com/repos/scrivo/highlight.php/zipball/850f4b44697a2552e892ffe71490ba2733c2fc6e",
+                "reference": "850f4b44697a2552e892ffe71490ba2733c2fc6e",
                 "shasum": ""
             },
             "require": {
-                "php": "^7.3|^8.0"
+                "ext-json": "*",
+                "php": ">=5.4"
             },
             "require-dev": {
-                "pestphp/pest": "^1.22",
-                "phpunit/phpunit": "^6.5||^9.0"
+                "phpunit/phpunit": "^4.8|^5.7",
+                "sabberworm/php-css-parser": "^8.3",
+                "symfony/finder": "^2.8|^3.4|^5.4",
+                "symfony/var-dumper": "^2.8|^3.4|^5.4"
+            },
+            "suggest": {
+                "ext-mbstring": "Allows highlighting code with unicode characters and supports language with unicode keywords"
             },
             "type": "library",
             "autoload": {
-                "psr-4": {
-                    "Spatie\\Color\\": "src"
+                "files": [
+                    "HighlightUtilities/functions.php"
+                ],
+                "psr-0": {
+                    "Highlight\\": "",
+                    "HighlightUtilities\\": ""
                 }
             },
             "notification-url": "https://packagist.org/downloads/",
             "license": [
-                "MIT"
+                "BSD-3-Clause"
             ],
             "authors": [
                 {
-                    "name": "Sebastian De Deyne",
-                    "email": "sebastian@spatie.be",
-                    "homepage": "https://spatie.be",
-                    "role": "Developer"
+                    "name": "Geert Bergman",
+                    "homepage": "http://www.scrivo.org/",
+                    "role": "Project Author"
+                },
+                {
+                    "name": "Vladimir Jimenez",
+                    "homepage": "https://allejo.io",
+                    "role": "Maintainer"
+                },
+                {
+                    "name": "Martin Folkers",
+                    "homepage": "https://twobrain.io",
+                    "role": "Contributor"
                 }
             ],
-            "description": "A little library to handle color conversions",
-            "homepage": "https://github.com/spatie/color",
+            "description": "Server side syntax highlighter that supports 185 languages. It's a PHP port of highlight.js",
             "keywords": [
-                "color",
-                "conversion",
-                "rgb",
-                "spatie"
+                "code",
+                "highlight",
+                "highlight.js",
+                "highlight.php",
+                "syntax"
             ],
             "support": {
-                "issues": "https://github.com/spatie/color/issues",
-                "source": "https://github.com/spatie/color/tree/1.8.0"
+                "issues": "https://github.com/scrivo/highlight.php/issues",
+                "source": "https://github.com/scrivo/highlight.php"
             },
             "funding": [
                 {
-                    "url": "https://github.com/spatie",
+                    "url": "https://github.com/allejo",
                     "type": "github"
                 }
             ],
-            "time": "2025-02-10T09:22:41+00:00"
+            "time": "2022-12-17T21:53:22+00:00"
         },
         {
             "name": "spatie/invade",
@@ -7691,6 +8306,71 @@
             "time": "2026-09-28T07:16:50+00:00"
         },
         {
+            "name": "spatie/shiki-php",
+            "version": "2.4.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/spatie/shiki-php.git",
+                "reference": "b8b0ca32d3a82bc5c533e68ffab96c5d4ec1b9ba"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/spatie/shiki-php/zipball/b8b0ca32d3a82bc5c533e68ffab96c5d4ec1b9ba",
+                "reference": "b8b0ca32d3a82bc5c533e68ffab96c5d4ec1b9ba",
+                "shasum": ""
+            },
+            "require": {
+                "ext-json": "*",
+                "php": "^8.0",
+                "symfony/process": "^5.4|^6.4|^7.1|^8.0"
+            },
+            "require-dev": {
+                "friendsofphp/php-cs-fixer": "^v3.0",
+                "pestphp/pest": "^1.8",
+                "phpunit/phpunit": "^9.5",
+                "spatie/pest-plugin-snapshots": "^1.1",
+                "spatie/ray": "^1.10"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Spatie\\ShikiPhp\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Rias Van der Veken",
+                    "email": "rias@spatie.be",
+                    "role": "Developer"
+                },
+                {
+                    "name": "Freek Van der Herten",
+                    "email": "freek@spatie.be",
+                    "role": "Developer"
+                }
+            ],
+            "description": "Highlight code using Shiki in PHP",
+            "homepage": "https://github.com/spatie/shiki-php",
+            "keywords": [
+                "shiki",
+                "spatie"
+            ],
+            "support": {
+                "source": "https://github.com/spatie/shiki-php/tree/2.4.0"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/spatie",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-04-27T14:27:52+00:00"
+        },
+        {
             "name": "spomky-labs/aes-key-wrap",
             "version": "7.0.2",
             "source": {
@@ -7760,16 +8440,16 @@
         },
         {
             "name": "spomky-labs/cbor-php",
-            "version": "3.5.1",
+            "version": "3.5.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Spomky-Labs/cbor-php.git",
-                "reference": "0fe47ba58ebba10c7748cdcca0ec69650dc669db"
+                "reference": "803cc0592deae69340e0f1834fc60a5b1252ddc0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Spomky-Labs/cbor-php/zipball/0fe47ba58ebba10c7748cdcca0ec69650dc669db",
-                "reference": "0fe47ba58ebba10c7748cdcca0ec69650dc669db",
+                "url": "https://api.github.com/repos/Spomky-Labs/cbor-php/zipball/803cc0592deae69340e0f1834fc60a5b1252ddc0",
+                "reference": "803cc0592deae69340e0f1834fc60a5b1252ddc0",
                 "shasum": ""
             },
             "require": {
@@ -7815,7 +8495,7 @@
             ],
             "support": {
                 "issues": "https://github.com/Spomky-Labs/cbor-php/issues",
-                "source": "https://github.com/Spomky-Labs/cbor-php/tree/3.5.1"
+                "source": "https://github.com/Spomky-Labs/cbor-php/tree/3.5.2"
             },
             "funding": [
                 {
@@ -7827,7 +8507,7 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-12-23T15:14:15+00:00"
+            "time": "2026-12-31T16:23:27+00:00"
         },
         {
             "name": "spomky-labs/pki-framework",
@@ -8711,24 +9391,30 @@
         },
         {
             "name": "symfony/html-sanitizer",
-            "version": "v7.4.28",
+            "version": "v8.2.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/html-sanitizer.git",
-                "reference": "139f9e9a5b0c7ef0d16edd97195c053220f1da30"
+                "reference": "411cd671762ebbfb00c2bd437019c0d48aeda511"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/html-sanitizer/zipball/139f9e9a5b0c7ef0d16edd97195c053220f1da30",
-                "reference": "139f9e9a5b0c7ef0d16edd97195c053220f1da30",
+                "url": "https://api.github.com/repos/symfony/html-sanitizer/zipball/411cd671762ebbfb00c2bd437019c0d48aeda511",
+                "reference": "411cd671762ebbfb00c2bd437019c0d48aeda511",
                 "shasum": ""
             },
             "require": {
                 "ext-dom": "*",
                 "league/uri": "^6.5|^7.0",
-                "masterminds/html5": "^2.7.2",
-                "php": ">=8.2",
-                "symfony/deprecation-contracts": "^2.5|^3"
+                "php": ">=8.4.1"
+            },
+            "conflict": {
+                "symfony/config": "<8.2",
+                "symfony/dependency-injection": "<8.2"
+            },
+            "require-dev": {
+                "symfony/config": "^8.2",
+                "symfony/dependency-injection": "^8.2"
             },
             "type": "library",
             "autoload": {
@@ -8761,7 +9447,7 @@
                 "sanitizer"
             ],
             "support": {
-                "source": "https://github.com/symfony/html-sanitizer/tree/v7.4.28"
+                "source": "https://github.com/symfony/html-sanitizer/tree/v8.2.3"
             },
             "funding": [
                 {
@@ -8781,7 +9467,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-30T05:59:36+00:00"
+            "time": "2026-12-30T08:27:25+00:00"
         },
         {
             "name": "symfony/http-foundation",
@@ -11548,6 +12234,75 @@
             "time": "2026-12-21T07:59:46+00:00"
         },
         {
+            "name": "ueberdosis/tiptap-php",
+            "version": "2.2.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/ueberdosis/tiptap-php.git",
+                "reference": "242a7a150c1233a01622e050152699382fb20bea"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/ueberdosis/tiptap-php/zipball/242a7a150c1233a01622e050152699382fb20bea",
+                "reference": "242a7a150c1233a01622e050152699382fb20bea",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^8.0",
+                "scrivo/highlight.php": "^9.18",
+                "spatie/shiki-php": "^2.0"
+            },
+            "require-dev": {
+                "friendsofphp/php-cs-fixer": "^3.5",
+                "pestphp/pest": "^1.21",
+                "phpunit/phpunit": "^9.5",
+                "vimeo/psalm": "^4.3"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Tiptap\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Hans Pagel",
+                    "email": "humans@tiptap.dev",
+                    "role": "Developer"
+                }
+            ],
+            "description": "A PHP package to work with Tiptap output",
+            "homepage": "https://github.com/ueberdosis/tiptap-php",
+            "keywords": [
+                "prosemirror",
+                "tiptap",
+                "ueberdosis"
+            ],
+            "support": {
+                "issues": "https://github.com/ueberdosis/tiptap-php/issues",
+                "source": "https://github.com/ueberdosis/tiptap-php/tree/2.2.1"
+            },
+            "funding": [
+                {
+                    "url": "https://tiptap.dev/pricing",
+                    "type": "custom"
+                },
+                {
+                    "url": "https://github.com/ueberdosis",
+                    "type": "github"
+                },
+                {
+                    "url": "https://opencollective.com/tiptap",
+                    "type": "open_collective"
+                }
+            ],
+            "time": "2026-10-19T10:48:00+00:00"
+        },
+        {
             "name": "vlucas/phpdotenv",
             "version": "v5.8.1",
             "source": {
@@ -12007,38 +12762,38 @@
     "packages-dev": [
         {
             "name": "barryvdh/laravel-ide-helper",
-            "version": "v3.8.0",
+            "version": "v3.9.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/barryvdh/laravel-ide-helper.git",
-                "reference": "f9521af2a0ed5ff1d70386cac3fae547a96be947"
+                "reference": "3d6e3568473f595368b6a5b2bbb42dd680872b9b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/barryvdh/laravel-ide-helper/zipball/f9521af2a0ed5ff1d70386cac3fae547a96be947",
-                "reference": "f9521af2a0ed5ff1d70386cac3fae547a96be947",
+                "url": "https://api.github.com/repos/barryvdh/laravel-ide-helper/zipball/3d6e3568473f595368b6a5b2bbb42dd680872b9b",
+                "reference": "3d6e3568473f595368b6a5b2bbb42dd680872b9b",
                 "shasum": ""
             },
             "require": {
                 "barryvdh/reflection-docblock": "^2.4",
                 "composer/class-map-generator": "^1.0",
                 "ext-json": "*",
-                "illuminate/console": "^11.15 || ^12 || ^13.0",
-                "illuminate/database": "^11.15 || ^12 || ^13.0",
-                "illuminate/filesystem": "^11.15 || ^12 || ^13.0",
-                "illuminate/support": "^11.15 || ^12 || ^13.0",
+                "illuminate/console": "^12 || ^13.0",
+                "illuminate/database": "^12 || ^13.0",
+                "illuminate/filesystem": "^12 || ^13.0",
+                "illuminate/support": "^12 || ^13.0",
                 "php": "^8.2"
             },
             "require-dev": {
                 "ext-pdo_sqlite": "*",
                 "friendsofphp/php-cs-fixer": "^3",
-                "illuminate/config": "^11.15 || ^12 || ^13.0",
-                "illuminate/view": "^11.15 || ^12 || ^13.0",
+                "illuminate/config": "^12 || ^13.0",
+                "illuminate/view": "^12 || ^13.0",
                 "larastan/larastan": "^3.1",
                 "mockery/mockery": "^1.4",
-                "orchestra/testbench": "^9.2 || ^10 || ^11.0",
+                "orchestra/testbench": "^10 || ^11.0",
                 "phpstan/phpstan-phpunit": "^2.0",
-                "phpunit/phpunit": "^10.5 || ^11.5.3 || ^12.5.12",
+                "phpunit/phpunit": "^11.5.3 || ^12.5.12",
                 "spatie/phpunit-snapshot-assertions": "^4 || ^5",
                 "vlucas/phpdotenv": "^5"
             },
@@ -12053,7 +12808,7 @@
                     ]
                 },
                 "branch-alias": {
-                    "dev-master": "3.7-dev"
+                    "dev-master": "3.8-dev"
                 }
             },
             "autoload": {
@@ -12086,7 +12841,7 @@
             ],
             "support": {
                 "issues": "https://github.com/barryvdh/laravel-ide-helper/issues",
-                "source": "https://github.com/barryvdh/laravel-ide-helper/tree/v3.8.0"
+                "source": "https://github.com/barryvdh/laravel-ide-helper/tree/v3.9.0"
             },
             "funding": [
                 {
@@ -12098,7 +12853,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-09-15T12:58:37+00:00"
+            "time": "2026-12-27T19:39:41+00:00"
         },
         {
             "name": "barryvdh/reflection-docblock",
@@ -12247,16 +13002,16 @@
         },
         {
             "name": "calebdw/larastan-livewire",
-            "version": "v2.6.0",
+            "version": "v2.7.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/calebdw/larastan-livewire.git",
-                "reference": "5f6d1665d57ba9f422e6b78f00eab0e1313e9505"
+                "reference": "33acd35e61ea14225c60d32c0122ec7c8a77cfa9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/calebdw/larastan-livewire/zipball/5f6d1665d57ba9f422e6b78f00eab0e1313e9505",
-                "reference": "5f6d1665d57ba9f422e6b78f00eab0e1313e9505",
+                "url": "https://api.github.com/repos/calebdw/larastan-livewire/zipball/33acd35e61ea14225c60d32c0122ec7c8a77cfa9",
+                "reference": "33acd35e61ea14225c60d32c0122ec7c8a77cfa9",
                 "shasum": ""
             },
             "require": {
@@ -12267,7 +13022,8 @@
                 "phpstan/phpstan": "^2.0"
             },
             "require-dev": {
-                "boundwize/structarmed": "^0.19.3",
+                "boundwize/structarmed": "^0.23.6",
+                "illuminate/testing": "^10.0 || ^11.0 || ^12.0 || ^13.0",
                 "phpunit/phpunit": "^11.5 || ^12.5 || ^13.4"
             },
             "type": "phpstan-extension",
@@ -12303,7 +13059,7 @@
             ],
             "support": {
                 "issues": "https://github.com/calebdw/larastan-livewire/issues",
-                "source": "https://github.com/calebdw/larastan-livewire/tree/v2.6.0"
+                "source": "https://github.com/calebdw/larastan-livewire/tree/v2.7.0"
             },
             "funding": [
                 {
@@ -12311,152 +13067,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-02T15:09:15+00:00"
-        },
-        {
-            "name": "composer/class-map-generator",
-            "version": "1.9.0",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/composer/class-map-generator.git",
-                "reference": "5fa48e0e1992ea8a786df3ceca80625c9a643b75"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/composer/class-map-generator/zipball/5fa48e0e1992ea8a786df3ceca80625c9a643b75",
-                "reference": "5fa48e0e1992ea8a786df3ceca80625c9a643b75",
-                "shasum": ""
-            },
-            "require": {
-                "composer/pcre": "^2.1 || ^3.1",
-                "php": "^7.2 || ^8.0",
-                "symfony/finder": "^4.4 || ^5.3 || ^6 || ^7 || ^8"
-            },
-            "require-dev": {
-                "phpstan/phpstan": "^1.12 || ^2",
-                "phpstan/phpstan-deprecation-rules": "^1 || ^2",
-                "phpstan/phpstan-phpunit": "^1 || ^2",
-                "phpstan/phpstan-strict-rules": "^1.1 || ^2",
-                "phpunit/phpunit": "^8",
-                "symfony/filesystem": "^5.4 || ^6 || ^7 || ^8"
-            },
-            "type": "library",
-            "extra": {
-                "branch-alias": {
-                    "dev-main": "1.x-dev"
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "Composer\\ClassMapGenerator\\": "src"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Jordi Boggiano",
-                    "email": "j.boggiano@seld.be",
-                    "homepage": "https://seld.be"
-                }
-            ],
-            "description": "Utilities to scan PHP code and generate class maps.",
-            "keywords": [
-                "classmap"
-            ],
-            "support": {
-                "issues": "https://github.com/composer/class-map-generator/issues",
-                "source": "https://github.com/composer/class-map-generator/tree/1.9.0"
-            },
-            "funding": [
-                {
-                    "url": "https://packagist.com",
-                    "type": "custom"
-                },
-                {
-                    "url": "https://github.com/composer",
-                    "type": "github"
-                }
-            ],
-            "time": "2026-11-03T10:10:19+00:00"
-        },
-        {
-            "name": "composer/pcre",
-            "version": "3.4.0",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/composer/pcre.git",
-                "reference": "d5a341b3fb61f3001970940afb1d332968a183ed"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/composer/pcre/zipball/d5a341b3fb61f3001970940afb1d332968a183ed",
-                "reference": "d5a341b3fb61f3001970940afb1d332968a183ed",
-                "shasum": ""
-            },
-            "require": {
-                "php": "^7.4 || ^8.0"
-            },
-            "conflict": {
-                "phpstan/phpstan": "<2.2.2"
-            },
-            "require-dev": {
-                "phpstan/phpstan": "^2",
-                "phpstan/phpstan-deprecation-rules": "^2",
-                "phpstan/phpstan-strict-rules": "^2",
-                "phpunit/phpunit": "^9"
-            },
-            "type": "library",
-            "extra": {
-                "phpstan": {
-                    "includes": [
-                        "extension.neon"
-                    ]
-                },
-                "branch-alias": {
-                    "dev-main": "3.x-dev"
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "Composer\\Pcre\\": "src"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Jordi Boggiano",
-                    "email": "j.boggiano@seld.be",
-                    "homepage": "http://seld.be"
-                }
-            ],
-            "description": "PCRE wrapping library that offers type-safe preg_* replacements.",
-            "keywords": [
-                "PCRE",
-                "preg",
-                "regex",
-                "regular expression"
-            ],
-            "support": {
-                "issues": "https://github.com/composer/pcre/issues",
-                "source": "https://github.com/composer/pcre/tree/3.4.0"
-            },
-            "funding": [
-                {
-                    "url": "https://packagist.com",
-                    "type": "custom"
-                },
-                {
-                    "url": "https://github.com/composer",
-                    "type": "github"
-                }
-            ],
-            "time": "2026-06-07T11:47:49+00:00"
+            "time": "2026-12-23T17:01:05+00:00"
         },
         {
             "name": "fakerphp/faker",
@@ -12523,16 +13134,16 @@
         },
         {
             "name": "fidry/cpu-core-counter",
-            "version": "1.4.1",
+            "version": "1.5.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/theofidry/cpu-core-counter.git",
-                "reference": "d384a7d0d6e67aa497327260ca95023e92dc2032"
+                "reference": "89ae8704b52a5a762789503878ed632fc172b3cc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/theofidry/cpu-core-counter/zipball/d384a7d0d6e67aa497327260ca95023e92dc2032",
-                "reference": "d384a7d0d6e67aa497327260ca95023e92dc2032",
+                "url": "https://api.github.com/repos/theofidry/cpu-core-counter/zipball/89ae8704b52a5a762789503878ed632fc172b3cc",
+                "reference": "89ae8704b52a5a762789503878ed632fc172b3cc",
                 "shasum": ""
             },
             "require": {
@@ -12573,7 +13184,7 @@
             ],
             "support": {
                 "issues": "https://github.com/theofidry/cpu-core-counter/issues",
-                "source": "https://github.com/theofidry/cpu-core-counter/tree/1.4.1"
+                "source": "https://github.com/theofidry/cpu-core-counter/tree/1.5.0"
             },
             "funding": [
                 {
@@ -12581,20 +13192,20 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-09-29T22:11:39+00:00"
+            "time": "2026-12-02T09:50:32+00:00"
         },
         {
             "name": "filp/whoops",
-            "version": "2.19.1",
+            "version": "2.19.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/filp/whoops.git",
-                "reference": "2915c807d7af61d8fb5c31d90c57af91d30f29fc"
+                "reference": "02574d08703aa9999b33dd91e847804fd149167a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/filp/whoops/zipball/2915c807d7af61d8fb5c31d90c57af91d30f29fc",
-                "reference": "2915c807d7af61d8fb5c31d90c57af91d30f29fc",
+                "url": "https://api.github.com/repos/filp/whoops/zipball/02574d08703aa9999b33dd91e847804fd149167a",
+                "reference": "02574d08703aa9999b33dd91e847804fd149167a",
                 "shasum": ""
             },
             "require": {
@@ -12644,7 +13255,7 @@
             ],
             "support": {
                 "issues": "https://github.com/filp/whoops/issues",
-                "source": "https://github.com/filp/whoops/tree/2.19.1"
+                "source": "https://github.com/filp/whoops/tree/2.19.5"
             },
             "funding": [
                 {
@@ -12652,7 +13263,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-02T12:00:00+00:00"
+            "time": "2026-12-14T00:10:13+00:00"
         },
         {
             "name": "hamcrest/hamcrest-php",
@@ -12812,16 +13423,16 @@
         },
         {
             "name": "larastan/larastan",
-            "version": "v3.14.0",
+            "version": "v3.16.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/larastan/larastan.git",
-                "reference": "d8fabc3fd35bec22b4f3f9c1144fc53c6686c43b"
+                "reference": "46fba71fa94df5011c123b279ebab7688c6b9b2b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/larastan/larastan/zipball/d8fabc3fd35bec22b4f3f9c1144fc53c6686c43b",
-                "reference": "d8fabc3fd35bec22b4f3f9c1144fc53c6686c43b",
+                "url": "https://api.github.com/repos/larastan/larastan/zipball/46fba71fa94df5011c123b279ebab7688c6b9b2b",
+                "reference": "46fba71fa94df5011c123b279ebab7688c6b9b2b",
                 "shasum": ""
             },
             "require": {
@@ -12834,7 +13445,7 @@
                 "illuminate/pipeline": "^11.44.2 || ^12.4.1 || ^13",
                 "illuminate/support": "^11.44.2 || ^12.4.1 || ^13",
                 "php": "^8.2",
-                "phpstan/phpstan": "^2.3.0"
+                "phpstan/phpstan": "^2.4.0"
             },
             "require-dev": {
                 "doctrine/coding-standard": "^14",
@@ -12889,7 +13500,7 @@
             ],
             "support": {
                 "issues": "https://github.com/larastan/larastan/issues",
-                "source": "https://github.com/larastan/larastan/tree/v3.14.0"
+                "source": "https://github.com/larastan/larastan/tree/v3.16.0"
             },
             "funding": [
                 {
@@ -12897,7 +13508,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-03T11:34:05+00:00"
+            "time": "2026-12-04T11:33:53+00:00"
         },
         {
             "name": "laravel/pint",
@@ -13113,36 +13724,36 @@
         },
         {
             "name": "nunomaduro/collision",
-            "version": "v8.9.5",
+            "version": "v8.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nunomaduro/collision.git",
-                "reference": "fb53eacd509a1d303858e2d20cfebf2d630254ec"
+                "reference": "53f370ed010d1f6f3efabbc7b071ad4d66815e36"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nunomaduro/collision/zipball/fb53eacd509a1d303858e2d20cfebf2d630254ec",
-                "reference": "fb53eacd509a1d303858e2d20cfebf2d630254ec",
+                "url": "https://api.github.com/repos/nunomaduro/collision/zipball/53f370ed010d1f6f3efabbc7b071ad4d66815e36",
+                "reference": "53f370ed010d1f6f3efabbc7b071ad4d66815e36",
                 "shasum": ""
             },
             "require": {
-                "filp/whoops": "^2.18.4",
-                "nunomaduro/termwind": "^2.4.0",
+                "filp/whoops": "^2.19.3",
+                "nunomaduro/termwind": "^2.4.1",
                 "php": "^8.2.0",
-                "symfony/console": "^7.4.14 || ^8.1.1"
+                "symfony/console": "^7.4.23 || ^8.1.11"
             },
             "conflict": {
                 "laravel/framework": "<11.48.0 || >=14.0.0",
                 "phpunit/phpunit": "<11.5.50 || >=14.0.0"
             },
             "require-dev": {
-                "brianium/paratest": "^7.8.5",
-                "larastan/larastan": "^3.10.0",
-                "laravel/framework": "^11.48.0 || ^12.56.0 || ^13.20.0",
-                "laravel/pint": "^1.29.3",
-                "orchestra/testbench-core": "^9.12.0 || ^10.12.1 || ^11.3.5",
-                "pestphp/pest": "^3.8.5 || ^4.7.5 || ^5.0.0",
-                "sebastian/environment": "^7.2.1 || ^8.1.2 || ^9.3.2"
+                "brianium/paratest": "^7.8.6",
+                "larastan/larastan": "^3.14.0",
+                "laravel/framework": "^11.57.1 || ^12.72.0 || ^13.40.0",
+                "laravel/pint": "^1.30.4",
+                "orchestra/testbench-core": "^9.24.0 || ^10.16.0 || ^11.6.0",
+                "pestphp/pest": "^3.8.7 || ^4.7.8 || ^5.3.5",
+                "sebastian/environment": "^7.2.1 || ^8.1.2 || ^9.3.3"
             },
             "type": "library",
             "extra": {
@@ -13205,7 +13816,7 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-07-15T19:09:14+00:00"
+            "time": "2026-12-18T18:38:12+00:00"
         },
         {
             "name": "pestphp/pest",
@@ -13725,11 +14336,11 @@
         },
         {
             "name": "phpstan/phpstan",
-            "version": "2.3.5",
+            "version": "2.4.1",
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpstan/zipball/645a1bd6bead15fc1b8474137467961d0fa30a79",
-                "reference": "645a1bd6bead15fc1b8474137467961d0fa30a79",
+                "url": "https://api.github.com/repos/phpstan/phpstan/zipball/bbf7021779e4d878e07921175373886dc8464944",
+                "reference": "bbf7021779e4d878e07921175373886dc8464944",
                 "shasum": ""
             },
             "require": {
@@ -13785,7 +14396,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-03T12:14:22+00:00"
+            "time": "2026-12-21T22:18:31+00:00"
         },
         {
             "name": "phpunit/php-code-coverage",
@@ -15216,16 +15827,16 @@
         },
         {
             "name": "spatie/backtrace",
-            "version": "1.8.2",
+            "version": "1.8.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/spatie/backtrace.git",
-                "reference": "8ffe78be5ed355b5009e3dd989d183433e9a5adc"
+                "reference": "ca71ece4ae217851bbd6fe8c455954b23ed7457b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/spatie/backtrace/zipball/8ffe78be5ed355b5009e3dd989d183433e9a5adc",
-                "reference": "8ffe78be5ed355b5009e3dd989d183433e9a5adc",
+                "url": "https://api.github.com/repos/spatie/backtrace/zipball/ca71ece4ae217851bbd6fe8c455954b23ed7457b",
+                "reference": "ca71ece4ae217851bbd6fe8c455954b23ed7457b",
                 "shasum": ""
             },
             "require": {
@@ -15264,7 +15875,7 @@
             ],
             "support": {
                 "issues": "https://github.com/spatie/backtrace/issues",
-                "source": "https://github.com/spatie/backtrace/tree/1.8.2"
+                "source": "https://github.com/spatie/backtrace/tree/1.8.4"
             },
             "funding": [
                 {
@@ -15276,7 +15887,7 @@
                     "type": "other"
                 }
             ],
-            "time": "2026-03-11T13:48:28+00:00"
+            "time": "2026-12-18T09:52:35+00:00"
         },
         {
             "name": "spatie/error-solutions",
@@ -15354,16 +15965,16 @@
         },
         {
             "name": "spatie/flare-client-php",
-            "version": "1.11.1",
+            "version": "1.11.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/spatie/flare-client-php.git",
-                "reference": "53f41b08a27cc039e1a8ed2be9a202e924f31bad"
+                "reference": "181cab18224b7ed3ec66bccdf645c0e04a1aa3b1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/spatie/flare-client-php/zipball/53f41b08a27cc039e1a8ed2be9a202e924f31bad",
-                "reference": "53f41b08a27cc039e1a8ed2be9a202e924f31bad",
+                "url": "https://api.github.com/repos/spatie/flare-client-php/zipball/181cab18224b7ed3ec66bccdf645c0e04a1aa3b1",
+                "reference": "181cab18224b7ed3ec66bccdf645c0e04a1aa3b1",
                 "shasum": ""
             },
             "require": {
@@ -15411,7 +16022,7 @@
             ],
             "support": {
                 "issues": "https://github.com/spatie/flare-client-php/issues",
-                "source": "https://github.com/spatie/flare-client-php/tree/1.11.1"
+                "source": "https://github.com/spatie/flare-client-php/tree/1.11.2"
             },
             "funding": [
                 {
@@ -15419,7 +16030,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-05-15T09:31:32+00:00"
+            "time": "2026-11-04T15:14:45+00:00"
         },
         {
             "name": "spatie/ignition",
@@ -15601,16 +16212,16 @@
         },
         {
             "name": "staabm/side-effects-detector",
-            "version": "1.0.5",
+            "version": "1.0.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/staabm/side-effects-detector.git",
-                "reference": "d8334211a140ce329c13726d4a715adbddd0a163"
+                "reference": "8436dff88fffa0ad10c9cb00adc79d2ce258032f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/staabm/side-effects-detector/zipball/d8334211a140ce329c13726d4a715adbddd0a163",
-                "reference": "d8334211a140ce329c13726d4a715adbddd0a163",
+                "url": "https://api.github.com/repos/staabm/side-effects-detector/zipball/8436dff88fffa0ad10c9cb00adc79d2ce258032f",
+                "reference": "8436dff88fffa0ad10c9cb00adc79d2ce258032f",
                 "shasum": ""
             },
             "require": {
@@ -15619,11 +16230,10 @@
             },
             "require-dev": {
                 "phpstan/extension-installer": "^1.4.3",
-                "phpstan/phpstan": "^1.12.6",
+                "phpstan/phpstan": "^2",
                 "phpunit/phpunit": "^9.6.21",
-                "symfony/var-dumper": "^5.4.43",
-                "tomasvotruba/type-coverage": "1.0.0",
-                "tomasvotruba/unused-public": "1.0.0"
+                "symfony/var-dumper": "^5.4.43|| ^6.0 || ^7.0 || ^8.0",
+                "tomasvotruba/unused-public": "^2"
             },
             "type": "library",
             "autoload": {
@@ -15641,7 +16251,7 @@
             ],
             "support": {
                 "issues": "https://github.com/staabm/side-effects-detector/issues",
-                "source": "https://github.com/staabm/side-effects-detector/tree/1.0.5"
+                "source": "https://github.com/staabm/side-effects-detector/tree/1.0.6"
             },
             "funding": [
                 {
@@ -15649,7 +16259,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2024-10-20T05:08:20+00:00"
+            "time": "2026-12-21T06:49:43+00:00"
         },
         {
             "name": "ta-tikoma/phpunit-architecture-test",

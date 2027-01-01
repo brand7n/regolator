@@ -2,6 +2,7 @@
 
 namespace App\Console\Commands;
 
+use Closure;
 use App\Models\Event;
 use App\Models\Order;
 use App\Models\OrderStatus;
@@ -98,7 +99,7 @@ class ExportOrders extends Command
     }
 
     /**
-     * @return list<array{header: string, value: \Closure(Order): string|null}>
+     * @return list<array{header: string, value: Closure(Order): string|null}>
      */
     protected function optionalColumns(): array
     {

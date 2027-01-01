@@ -2,6 +2,10 @@
 
 namespace App\Filament\Resources;
 
+use Filament\Actions\Action;
+use Filament\Actions\DeleteAction;
+use Filament\Actions\BulkActionGroup;
+use Filament\Actions\DeleteBulkAction;
 use App\Filament\Resources\EventTrackResource\Pages;
 use App\Models\EventTrack;
 use App\Models\Kennel;
@@ -15,7 +19,7 @@ class EventTrackResource extends Resource
 {
     protected static ?string $model = EventTrack::class;
 
-    protected static ?string $navigationIcon = 'heroicon-o-map';
+    protected static string | \BackedEnum | null $navigationIcon = 'heroicon-o-map';
 
     protected static ?string $slug = 'tracks';
 
@@ -67,17 +71,17 @@ class EventTrackResource extends Resource
                         ? $query->whereHas('event', fn (Builder $event) => $event->where('kennel_id', $data['value']))
                         : $query),
             ])
-            ->actions([
-                Tables\Actions\Action::make('download')
+            ->recordActions([
+                Action::make('download')
                     ->label('GPX')
                     ->icon('heroicon-o-arrow-down-tray')
                     ->url(fn (EventTrack $record): string => Storage::disk('public')->url($record->path))
                     ->openUrlInNewTab(),
-                Tables\Actions\DeleteAction::make(),
+                DeleteAction::make(),
             ])
-            ->bulkActions([
-                Tables\Actions\BulkActionGroup::make([
-                    Tables\Actions\DeleteBulkAction::make(),
+            ->toolbarActions([
+                BulkActionGroup::make([
+                    DeleteBulkAction::make(),
                 ]),
             ])
             ->defaultSort('created_at', 'desc');

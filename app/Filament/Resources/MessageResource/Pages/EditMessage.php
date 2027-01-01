@@ -2,6 +2,7 @@
 
 namespace App\Filament\Resources\MessageResource\Pages;
 
+use Throwable;
 use App\Filament\Resources\MessageResource;
 use App\Jobs\SendEventMessage;
 use App\Mail\EventMessage;
@@ -69,7 +70,7 @@ class EditMessage extends EditRecord
                 ->label('Send Test')
                 ->icon('heroicon-o-beaker')
                 ->color('gray')
-                ->form([
+                ->schema([
                     Select::make('user_ids')
                         ->label('Test Recipients')
                         ->multiple()
@@ -121,7 +122,7 @@ class EditMessage extends EditRecord
                             ]);
 
                             $count++;
-                        } catch (\Throwable $e) {
+                        } catch (Throwable $e) {
                             Log::error('failed to send test message', [
                                 'message_id' => $message->id,
                                 'user_id' => $userId,
