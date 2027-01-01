@@ -1,4 +1,36 @@
 <x-app-layout>
+    @if (session('prompt_passkey'))
+        <div x-data="{ status: '', error: '' }" class="px-4 pt-8">
+            <div class="px-4 py-5 sm:p-6 bg-white dark:bg-gray-800 border-s-4 border-indigo-500 shadow-sm sm:rounded-lg">
+                <h2 class="text-lg font-medium text-gray-900 dark:text-white">Skip the wait next time</h2>
+                <p class="mt-1 text-sm text-gray-600 dark:text-gray-400">
+                    Add a passkey and sign in with your fingerprint, face, or device PIN instead of waiting on a login link.
+                </p>
+
+                <button
+                    type="button"
+                    x-show="window.Passkeys?.isSupported()"
+                    @click="
+                        error = '';
+                        window.Passkeys.register({ name: 'My device' })
+                            .then(() => { status = 'Passkey added — use it to sign in next time.'; })
+                            .catch(err => { error = err.message; });
+                    "
+                    class="mt-4 inline-flex items-center px-4 py-2 bg-gray-800 border border-transparent rounded-md font-semibold text-xs text-white uppercase tracking-widest hover:bg-gray-700 dark:bg-gray-200 dark:text-gray-800 dark:hover:bg-white focus:outline-hidden focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 dark:focus:ring-offset-gray-800 transition ease-in-out duration-150"
+                >
+                    Add a passkey
+                </button>
+
+                <p x-show="!window.Passkeys?.isSupported()" class="mt-4 text-sm text-gray-600 dark:text-gray-400">
+                    Passkeys are not supported in this browser.
+                </p>
+
+                <p x-show="status" x-text="status" class="mt-3 text-sm text-green-600 dark:text-green-400"></p>
+                <p x-show="error" x-text="error" class="mt-3 text-sm text-red-600 dark:text-red-400"></p>
+            </div>
+        </div>
+    @endif
+
     <x-rego-section>
         <x-slot name="title">{{ $show === 'past' ? 'Past Events' : 'Upcoming Events' }}</x-slot>
         <x-slot name="content">

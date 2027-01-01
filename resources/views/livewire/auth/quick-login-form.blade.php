@@ -48,4 +48,6 @@
             </div>
         </form>
     @endif
+
+    <x-passkey-sign-in />
 </div>

@@ -22,6 +22,45 @@ test('the admin login page offers passkey sign in', function () {
         ->assertSee('assets/passkeys-', false);
 });
 
+test('the canihazemail page offers passkey sign in', function () {
+    $this->get('/canihazemail')
+        ->assertSuccessful()
+        ->assertSee('Sign in with a passkey')
+        ->assertSee('window.Passkeys.verify', false);
+});
+
+test('logging in without a passkey prompts to add one', function () {
+    $user = User::create([
+        'name' => 'No Passkey',
+        'email' => 'nopasskey@example.com',
+        'password' => 'secret',
+    ]);
+
+    $this->followingRedirects()
+        ->get('/quicklogin/'.$user->getQuickLogin())
+        ->assertSuccessful()
+        ->assertSee('Skip the wait next time');
+});
+
+test('logging in with a passkey does not prompt', function () {
+    $user = User::create([
+        'name' => 'Has Passkey',
+        'email' => 'haspasskey@example.com',
+        'password' => 'secret',
+    ]);
+
+    $user->passkeys()->create([
+        'name' => 'Test device',
+        'credential_id' => 'credential-id',
+        'credential' => ['id' => 'credential-id'],
+    ]);
+
+    $this->followingRedirects()
+        ->get('/quicklogin/'.$user->getQuickLogin())
+        ->assertSuccessful()
+        ->assertDontSee('Skip the wait next time');
+});
+
 test('an authenticated user gets registration options without a password confirmation', function () {
     $user = User::create([
         'name' => 'Passkey User',

@@ -113,6 +113,10 @@ Route::get('quicklogin/{key}', function ($key, Request $request) {
         $user->email_verified_at = Carbon::now();
         $user->save();
 
+        if (! $user->hasPasskeysEnabled()) {
+            $request->session()->flash('prompt_passkey', true);
+        }
+
         $action = $request->query('action', 'dashboard');
 
         if ($action === 'unsubscribe') {
