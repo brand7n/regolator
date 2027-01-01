@@ -42,18 +42,18 @@ test('user update logs changed field names in description', function () {
     $this->user->kennel = 'Pittsburgh H3';
     $this->user->save();
 
-    $activity = $this->user->activities()->where('description', 'like', '%updated%')->latest('id')->first();
+    $activity = $this->user->activitiesAsSubject()->where('description', 'like', '%updated%')->latest('id')->first();
     expect($activity)->not->toBeNull()
         ->and($activity->description)->toContain('user updated')
         ->and($activity->description)->toContain('Test User');
 });
 
 test('user update with logOnlyDirty skips unchanged saves', function () {
-    $count = $this->user->activities()->count();
+    $count = $this->user->activitiesAsSubject()->count();
 
     $this->user->save();
 
-    expect($this->user->activities()->count())->toBe($count);
+    expect($this->user->activitiesAsSubject()->count())->toBe($count);
 });
 
 test('order update logs user and event in description', function () {
@@ -66,7 +66,7 @@ test('order update logs user and event in description', function () {
     $order->status = OrderStatus::PaypalPending;
     $order->save();
 
-    $activity = $order->activities()->where('description', 'like', '%updated%')->latest('id')->first();
+    $activity = $order->activitiesAsSubject()->where('description', 'like', '%updated%')->latest('id')->first();
     expect($activity)->not->toBeNull()
         ->and($activity->description)->toContain('Test User')
         ->and($activity->description)->toContain('Test Event')
@@ -78,9 +78,9 @@ test('activity log format shows changed fields for user updates', function () {
     $this->user->nerd_name = 'Pat';
     $this->user->save();
 
-    $activity = $this->user->activities()->where('description', 'like', '%updated%')->latest('id')->first();
-    $changed = $activity->properties->get('attributes', []);
-    $old = $activity->properties->get('old', []);
+    $activity = $this->user->activitiesAsSubject()->where('description', 'like', '%updated%')->latest('id')->first();
+    $changed = $activity->attribute_changes->get('attributes', []);
+    $old = $activity->attribute_changes->get('old', []);
     $ignore = ['updated_at', 'remember_token', 'email_verified_at', 'password'];
 
     $fields = collect($changed)
@@ -94,13 +94,13 @@ test('activity log format shows changed fields for user updates', function () {
 });
 
 test('login-only changes do not create activity log entries', function () {
-    $count = $this->user->activities()->count();
+    $count = $this->user->activitiesAsSubject()->count();
 
     $this->user->email_verified_at = now();
     $this->user->remember_token = 'new-token';
     $this->user->save();
 
-    expect($this->user->activities()->count())->toBe($count);
+    expect($this->user->activitiesAsSubject()->count())->toBe($count);
 });
 
 test('activity log widget renders subject and changed fields', function () {
@@ -117,19 +117,19 @@ test('activity log widget renders subject and changed fields', function () {
 });
 
 test('event updates are labelled and only logged when dirty', function () {
-    $count = $this->event->activities()->count();
+    $count = $this->event->activitiesAsSubject()->count();
 
     // Unchanged save (e.g. a no-op calendar sync) must not write activity
     $this->event->save();
-    expect($this->event->activities()->count())->toBe($count);
+    expect($this->event->activitiesAsSubject()->count())->toBe($count);
 
     $this->event->name = 'Renamed Event';
     $this->event->save();
 
-    $activity = $this->event->activities()->latest('id')->first();
-    expect($this->event->activities()->count())->toBe($count + 1)
+    $activity = $this->event->activitiesAsSubject()->latest('id')->first();
+    expect($this->event->activitiesAsSubject()->count())->toBe($count + 1)
         ->and($activity->description)->toBe('event updated: Renamed Event')
-        ->and($activity->properties->get('attributes'))->toHaveKey('name');
+        ->and($activity->attribute_changes->get('attributes'))->toHaveKey('name');
 });
 
 test('message updates are labelled', function () {
@@ -145,7 +145,7 @@ test('message updates are labelled', function () {
     $message->subject = 'Camp Notice v2';
     $message->save();
 
-    $activity = $message->activities()->latest('id')->first();
+    $activity = $message->activitiesAsSubject()->latest('id')->first();
     expect($activity->description)->toBe('message updated: Camp Notice v2');
 });
 

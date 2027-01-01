@@ -132,7 +132,7 @@ test('activity log records order status changes', function () {
     $order->status = OrderStatus::Accepted;
     $order->save();
 
-    $activity = $order->activities()->latest()->first();
+    $activity = $order->activitiesAsSubject()->latest()->first();
     expect($activity->description)->toContain('Test User')
         ->and($activity->description)->toContain('Order Test Event');
 });
@@ -144,13 +144,13 @@ test('activity log uses logOnlyDirty', function () {
         'status' => OrderStatus::Invited,
     ]);
 
-    $initialCount = $order->activities()->count();
+    $initialCount = $order->activitiesAsSubject()->count();
 
     // Save without changes
     $order->save();
 
     // Should not log a new activity when nothing changed
-    expect($order->activities()->count())->toBe($initialCount);
+    expect($order->activitiesAsSubject()->count())->toBe($initialCount);
 });
 
 test('verify returns true and processes payment on completed paypal order', function () {

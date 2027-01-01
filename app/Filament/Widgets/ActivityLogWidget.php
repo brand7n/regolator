@@ -26,8 +26,8 @@ class ActivityLogWidget extends BaseWidget
                     ->getStateUsing(function (Activity $record) {
                         return optional($record->causer)->name
                             ?? optional($record->subject)->name
-                            ?? $record->properties->get('old.name')
-                            ?? $record->properties->get('attributes.name')
+                            ?? $record->attribute_changes?->get('old.name')
+                            ?? $record->attribute_changes?->get('attributes.name')
                             ?? 'System';
                     }),
 
@@ -57,8 +57,8 @@ class ActivityLogWidget extends BaseWidget
                     ->label('Description')
                     ->wrap()
                     ->formatStateUsing(function (string $state, Activity $record) {
-                        $changed = $record->properties->get('attributes', []);
-                        $old = $record->properties->get('old', []);
+                        $changed = $record->attribute_changes?->get('attributes', []) ?? [];
+                        $old = $record->attribute_changes?->get('old', []) ?? [];
 
                         if ($state === 'deleted') {
                             $name = $old['name'] ?? $changed['name'] ?? null;
