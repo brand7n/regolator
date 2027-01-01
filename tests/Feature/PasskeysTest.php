@@ -14,6 +14,14 @@ test('passkey management requires authentication', function () {
     $this->postJson('/user/passkeys')->assertUnauthorized();
 });
 
+test('the admin login page offers passkey sign in', function () {
+    $this->get('/admin/login')
+        ->assertSuccessful()
+        ->assertSee('Sign in with a passkey')
+        ->assertSee('window.Passkeys.verify', false)
+        ->assertSee('assets/passkeys-', false);
+});
+
 test('an authenticated user gets registration options without a password confirmation', function () {
     $user = User::create([
         'name' => 'Passkey User',
