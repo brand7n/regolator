@@ -117,6 +117,7 @@ return [
     'limiters' => [
         'login' => 'login',
         'two-factor' => 'two-factor',
+        'passkeys' => 'passkeys',
     ],
 
     /*
@@ -148,6 +149,7 @@ return [
         // Features::resetPasswords(),
         // Features::emailVerification(),
         Features::updateProfileInformation(),
+        Features::passkeys(['confirmPassword' => false]),
         // Features::updatePasswords(),
         // Features::twoFactorAuthentication([
         //     'confirm' => true,
