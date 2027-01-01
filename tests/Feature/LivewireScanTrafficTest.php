@@ -10,6 +10,7 @@ use Livewire\Features\SupportFileUploads\MissingFileUploadsTraitException;
 use Livewire\Features\SupportReleaseTokens\ReleaseToken;
 use Livewire\Livewire;
 use Livewire\Mechanisms\HandleComponents\CorruptComponentPayloadException;
+use Livewire\Mechanisms\HandleRequests\EndpointResolver;
 
 test('a tampered livewire payload gets a bare 419 instead of a 500', function () {
     $snapshot = json_encode([
@@ -23,10 +24,15 @@ test('a tampered livewire payload gets a bare 419 instead of a 500', function ()
         'checksum' => 'not-the-real-checksum',
     ]);
 
+    // Livewire only answers with the bare 419 when debug is off.
+    config(['app.debug' => false]);
+
     $this->from('/canihazemail')
-        ->postJson('/livewire/update', [
+        // Livewire 4 moved the endpoint to a per-install hash prefix and now
+        // 404s anything without the X-Livewire header.
+        ->postJson(EndpointResolver::updatePath(), [
             'components' => [['snapshot' => $snapshot, 'updates' => (object) [], 'calls' => []]],
-        ])
+        ], ['X-Livewire' => 'true'])
         // Livewire's own render() answers production traffic with an empty 419,
         // which its JS turns into "This page has expired. Refresh?".
         ->assertStatus(419);
