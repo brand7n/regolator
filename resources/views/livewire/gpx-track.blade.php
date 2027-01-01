@@ -6,7 +6,7 @@
     @if($tracks->isNotEmpty())
         <ul class="py-3 space-y-2">
             @foreach($tracks as $track)
-                <li class="flex items-center justify-between gap-4 rounded border border-gray-200 dark:border-gray-700 p-2">
+                <li class="flex items-center justify-between gap-4 rounded-sm border border-gray-200 dark:border-gray-700 p-2">
                     <div>
                         <a href="{{ Storage::url($track->path) }}" download class="underline">{{ $track->name }}</a>
                         <p class="text-sm font-normal text-gray-600 dark:text-gray-400">
@@ -36,7 +36,7 @@
                 <span class="text-sm font-normal text-red-600 dark:text-red-400">{{ $message }}</span>
             @enderror
             <button type="submit" wire:loading.attr="disabled"
-                    class="mt-2 rounded bg-gray-800 px-4 py-2 text-white dark:bg-gray-200 dark:text-gray-900">
+                    class="mt-2 rounded-sm bg-gray-800 px-4 py-2 text-white dark:bg-gray-200 dark:text-gray-900">
                 <span wire:loading.remove wire:target="gpx">Upload track</span>
                 <span wire:loading wire:target="gpx">Uploading&hellip;</span>
             </button>

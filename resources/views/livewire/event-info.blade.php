@@ -1,6 +1,6 @@
-<div class="max-w-md mx-auto p-4 bg-gray-900 rounded shadow shadow-gray-800">
+<div class="max-w-md mx-auto p-4 bg-gray-900 rounded-sm shadow-sm shadow-gray-800">
     @if (session()->has('message'))
-        <div class="mb-3 p-2 text-green-200 bg-green-900 rounded">
+        <div class="mb-3 p-2 text-green-200 bg-green-900 rounded-sm">
             {{ session('message') }}
         </div>
     @endif
@@ -44,7 +44,7 @@
                     type="submit"
                     class="mt-2 inline-flex items-center justify-center rounded-md border-0 py-1.5 px-4
                            text-sm font-medium text-white bg-indigo-600 ring-1 ring-inset ring-gray-700
-                           hover:bg-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-600"
+                           hover:bg-indigo-500 focus:outline-hidden focus:ring-2 focus:ring-indigo-600"
                     wire:loading.attr="disabled"
                 >
                     Submit

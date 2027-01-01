@@ -6,7 +6,7 @@
                 <a href="{{ route('events.show', $event) }}" class="block mb-4 p-4 rounded-lg border border-gray-200 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-700 transition">
                     <div class="flex items-center gap-4">
                         @if($event->event_photo_path)
-                            <img class="h-24 w-24 object-cover rounded" src="{{ Storage::url($event->event_photo_path) }}" alt="{{ $event->name }}" />
+                            <img class="h-24 w-24 object-cover rounded-sm" src="{{ Storage::url($event->event_photo_path) }}" alt="{{ $event->name }}" />
                         @endif
                         <div>
                             <h2 class="text-lg font-bold text-gray-900 dark:text-white">{{ $event->name }}</h2>
