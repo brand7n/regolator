@@ -17,7 +17,7 @@
                 <img class="rounded-full h-20 w-20 object-cover" src="{{ $rego->profile_photo_url }}" alt="{{ $rego->name }}">
                 <div class="min-w-0 flex-auto">
                     <p class="text-sm font-semibold leading-6 text-gray-900 dark:text-white">{{ $rego->name }}</p>
-                    <p class="mt-1 truncate text-xs leading-5 text-gray-500 dark:text-gray-400">Registered {{ $rego->rego_paid_at->setTimezone('US/Eastern')->diffForHumans() }}</p>
+                    <p class="mt-1 truncate text-xs leading-5 text-gray-500 dark:text-gray-400">Registered {{ $rego->rego_paid_at->setTimezone('America/New_York')->diffForHumans() }}</p>
                 </div>
             </div>
             <div class="hidden shrink-0 sm:flex sm:flex-col sm:items-end">
