@@ -93,6 +93,14 @@ test('activity log format shows changed fields for user updates', function () {
         ->and($fields)->not->toContain('updated_at');
 });
 
+test('activity log widget names a deleted subject', function () {
+    $this->user->delete();
+
+    Livewire::actingAs($this->admin)
+        ->test(ActivityLogWidget::class)
+        ->assertSee('deleted: Test User');
+});
+
 test('login-only changes do not create activity log entries', function () {
     $count = $this->user->activitiesAsSubject()->count();
 

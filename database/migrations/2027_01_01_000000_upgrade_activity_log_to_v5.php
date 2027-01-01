@@ -38,6 +38,17 @@ return new class extends Migration
 
     public function down(): void
     {
+        DB::table('activity_log')->whereNotNull('attribute_changes')->chunkById(500, function ($rows) {
+            foreach ($rows as $row) {
+                $changes = json_decode((string) $row->attribute_changes, true) ?: [];
+                $properties = json_decode((string) $row->properties, true) ?: [];
+
+                DB::table('activity_log')->where('id', $row->id)->update([
+                    'properties' => json_encode(array_merge($properties, $changes)),
+                ]);
+            }
+        });
+
         Schema::table('activity_log', function (Blueprint $table) {
             $table->uuid('batch_uuid')->nullable()->after('properties');
             $table->dropColumn('attribute_changes');

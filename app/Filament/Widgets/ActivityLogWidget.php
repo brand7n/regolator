@@ -26,8 +26,8 @@ class ActivityLogWidget extends BaseWidget
                     ->getStateUsing(function (Activity $record) {
                         return optional($record->causer)->name
                             ?? optional($record->subject)->name
-                            ?? $record->attribute_changes?->get('old.name')
-                            ?? $record->attribute_changes?->get('attributes.name')
+                            ?? data_get($record->attribute_changes, 'old.name')
+                            ?? data_get($record->attribute_changes, 'attributes.name')
                             ?? 'System';
                     }),
 
