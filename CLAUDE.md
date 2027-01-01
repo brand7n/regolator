@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-Regolator is a Laravel 12 event registration system for hash house events. It handles user sign-up, event management, PayPal payment processing, and admin via Filament. The stack is PHP 8.5, Livewire 3, Filament 3, Tailwind CSS, and Vite.
+Regolator is a Laravel 13 event registration system for hash house events. It handles user sign-up, event management, PayPal payment processing, and admin via Filament. The stack is PHP 8.5, Livewire 4, Filament 5, Tailwind CSS, and Vite.
 
 ## Common Commands
 

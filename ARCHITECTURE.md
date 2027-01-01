@@ -1,6 +1,6 @@
 # Architecture
 
-High-level map of the Regolator codebase (Laravel 12 event registration for hash house
+High-level map of the Regolator codebase (Laravel 13 event registration for hash house
 harriers). Read this first instead of re-discovering the layout. Keep it under ~300 lines.
 
 ## 1. Shape of the app
@@ -257,7 +257,7 @@ Runs offline-safe: any HTTP/provider failure is caught and logged, the event is 
 
 | Dependency | Used for |
 |---|---|
-| `laravel/framework` 12 | Everything; the `Http::` facade drives PayPal calls in `Order::verify()` |
+| `laravel/framework` 13 | Everything; the `Http::` facade drives PayPal calls in `Order::verify()` |
 | `livewire/livewire` 3 | `app/Livewire/*` interactive UI, mounted from Blade views |
 | `filament/filament` 3 | Entire `/admin` panel: `app/Filament/Resources/*` |
 | `laravel/jetstream` + `fortify` | Auth scaffolding: `app/Actions/*`, `app/Providers/FortifyServiceProvider.php`, `resources/views/auth/*` |
