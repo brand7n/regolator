@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "3adbbe1f0e93b412afc6de0a05cb1c64",
+    "content-hash": "6968c4cc53ce73f972793bfa0f85b3d2",
     "packages": [
         {
             "name": "adbario/php-dot-notation",
@@ -2864,16 +2864,16 @@
         },
         {
             "name": "filament/actions",
-            "version": "v4.17.7",
+            "version": "v5.12.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/filamentphp/actions.git",
-                "reference": "20ea7eb3ab5992bc1bbc319353e4a1724cf0d94a"
+                "reference": "dd2336d36870a558b11613f126b1829617387232"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/filamentphp/actions/zipball/20ea7eb3ab5992bc1bbc319353e4a1724cf0d94a",
-                "reference": "20ea7eb3ab5992bc1bbc319353e4a1724cf0d94a",
+                "url": "https://api.github.com/repos/filamentphp/actions/zipball/dd2336d36870a558b11613f126b1829617387232",
+                "reference": "dd2336d36870a558b11613f126b1829617387232",
                 "shasum": ""
             },
             "require": {
@@ -2909,20 +2909,20 @@
                 "issues": "https://github.com/filamentphp/filament/issues",
                 "source": "https://github.com/filamentphp/filament"
             },
-            "time": "2026-12-18T12:04:59+00:00"
+            "time": "2026-12-18T12:07:18+00:00"
         },
         {
             "name": "filament/filament",
-            "version": "v4.17.7",
+            "version": "v5.12.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/filamentphp/panels.git",
-                "reference": "32cef4afb4feaa898b08edfe2a440f7cc9dd6af5"
+                "reference": "121cf5a352d7dd25dc298fcfcc8a83111ce1ef8b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/filamentphp/panels/zipball/32cef4afb4feaa898b08edfe2a440f7cc9dd6af5",
-                "reference": "32cef4afb4feaa898b08edfe2a440f7cc9dd6af5",
+                "url": "https://api.github.com/repos/filamentphp/panels/zipball/121cf5a352d7dd25dc298fcfcc8a83111ce1ef8b",
+                "reference": "121cf5a352d7dd25dc298fcfcc8a83111ce1ef8b",
                 "shasum": ""
             },
             "require": {
@@ -2967,20 +2967,20 @@
                 "issues": "https://github.com/filamentphp/filament/issues",
                 "source": "https://github.com/filamentphp/filament"
             },
-            "time": "2026-12-18T12:00:27+00:00"
+            "time": "2026-12-18T11:57:34+00:00"
         },
         {
             "name": "filament/forms",
-            "version": "v4.17.7",
+            "version": "v5.12.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/filamentphp/forms.git",
-                "reference": "d6a0de36b8baccdefbdb7d5487947003597df7f7"
+                "reference": "48d7f427404c8d3272fb11caca79f71874f58f1a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/filamentphp/forms/zipball/d6a0de36b8baccdefbdb7d5487947003597df7f7",
-                "reference": "d6a0de36b8baccdefbdb7d5487947003597df7f7",
+                "url": "https://api.github.com/repos/filamentphp/forms/zipball/48d7f427404c8d3272fb11caca79f71874f58f1a",
+                "reference": "48d7f427404c8d3272fb11caca79f71874f58f1a",
                 "shasum": ""
             },
             "require": {
@@ -3020,20 +3020,20 @@
                 "issues": "https://github.com/filamentphp/filament/issues",
                 "source": "https://github.com/filamentphp/filament"
             },
-            "time": "2026-12-18T11:56:28+00:00"
+            "time": "2026-12-18T11:56:43+00:00"
         },
         {
             "name": "filament/infolists",
-            "version": "v4.17.7",
+            "version": "v5.12.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/filamentphp/infolists.git",
-                "reference": "9c2b2fb9eb00082189427147fb0cabebb470116d"
+                "reference": "a5750e48a96a98b36abcd31ec4e31b86ac592cb7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/filamentphp/infolists/zipball/9c2b2fb9eb00082189427147fb0cabebb470116d",
-                "reference": "9c2b2fb9eb00082189427147fb0cabebb470116d",
+                "url": "https://api.github.com/repos/filamentphp/infolists/zipball/a5750e48a96a98b36abcd31ec4e31b86ac592cb7",
+                "reference": "a5750e48a96a98b36abcd31ec4e31b86ac592cb7",
                 "shasum": ""
             },
             "require": {
@@ -3065,20 +3065,20 @@
                 "issues": "https://github.com/filamentphp/filament/issues",
                 "source": "https://github.com/filamentphp/filament"
             },
-            "time": "2026-12-18T12:03:12+00:00"
+            "time": "2026-12-18T12:01:32+00:00"
         },
         {
             "name": "filament/notifications",
-            "version": "v4.17.7",
+            "version": "v5.12.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/filamentphp/notifications.git",
-                "reference": "aaf3cc89cff45a5fc636ccacb473909387515201"
+                "reference": "e0f852eb8f7054adf092033dd4b3a59a35341dff"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/filamentphp/notifications/zipball/aaf3cc89cff45a5fc636ccacb473909387515201",
-                "reference": "aaf3cc89cff45a5fc636ccacb473909387515201",
+                "url": "https://api.github.com/repos/filamentphp/notifications/zipball/e0f852eb8f7054adf092033dd4b3a59a35341dff",
+                "reference": "e0f852eb8f7054adf092033dd4b3a59a35341dff",
                 "shasum": ""
             },
             "require": {
@@ -3112,20 +3112,20 @@
                 "issues": "https://github.com/filamentphp/filament/issues",
                 "source": "https://github.com/filamentphp/filament"
             },
-            "time": "2026-12-18T12:05:27+00:00"
+            "time": "2026-12-18T12:00:48+00:00"
         },
         {
             "name": "filament/query-builder",
-            "version": "v4.17.7",
+            "version": "v5.12.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/filamentphp/query-builder.git",
-                "reference": "bcd0ef1fb99af91c0385a6fa286775d786df1e16"
+                "reference": "6ff49f537e4255376828616cfc4473a928f829c2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/filamentphp/query-builder/zipball/bcd0ef1fb99af91c0385a6fa286775d786df1e16",
-                "reference": "bcd0ef1fb99af91c0385a6fa286775d786df1e16",
+                "url": "https://api.github.com/repos/filamentphp/query-builder/zipball/6ff49f537e4255376828616cfc4473a928f829c2",
+                "reference": "6ff49f537e4255376828616cfc4473a928f829c2",
                 "shasum": ""
             },
             "require": {
@@ -3158,20 +3158,20 @@
                 "issues": "https://github.com/filamentphp/filament/issues",
                 "source": "https://github.com/filamentphp/filament"
             },
-            "time": "2026-12-18T12:03:49+00:00"
+            "time": "2026-12-18T12:05:24+00:00"
         },
         {
             "name": "filament/schemas",
-            "version": "v4.17.7",
+            "version": "v5.12.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/filamentphp/schemas.git",
-                "reference": "085ef3b4ae2372ebfb3c53eebdb9e16269c852a7"
+                "reference": "3efb7dbacea9517624b037dfafb24aadf256f635"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/filamentphp/schemas/zipball/085ef3b4ae2372ebfb3c53eebdb9e16269c852a7",
-                "reference": "085ef3b4ae2372ebfb3c53eebdb9e16269c852a7",
+                "url": "https://api.github.com/repos/filamentphp/schemas/zipball/3efb7dbacea9517624b037dfafb24aadf256f635",
+                "reference": "3efb7dbacea9517624b037dfafb24aadf256f635",
                 "shasum": ""
             },
             "require": {
@@ -3203,20 +3203,20 @@
                 "issues": "https://github.com/filamentphp/filament/issues",
                 "source": "https://github.com/filamentphp/filament"
             },
-            "time": "2026-12-18T11:56:05+00:00"
+            "time": "2026-12-18T12:06:54+00:00"
         },
         {
             "name": "filament/support",
-            "version": "v4.17.7",
+            "version": "v5.12.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/filamentphp/support.git",
-                "reference": "3d15de130804a6f3780f698144e3b1e69de2f91c"
+                "reference": "a21bbf4cdf656591797c1a6e7376ded5cb6d24bd"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/filamentphp/support/zipball/3d15de130804a6f3780f698144e3b1e69de2f91c",
-                "reference": "3d15de130804a6f3780f698144e3b1e69de2f91c",
+                "url": "https://api.github.com/repos/filamentphp/support/zipball/a21bbf4cdf656591797c1a6e7376ded5cb6d24bd",
+                "reference": "a21bbf4cdf656591797c1a6e7376ded5cb6d24bd",
                 "shasum": ""
             },
             "require": {
@@ -3229,7 +3229,7 @@
                 "kirschbaum-development/eloquent-power-joins": "^4.0",
                 "league/flysystem": "^3.0",
                 "league/uri-components": "^7.0",
-                "livewire/livewire": "^3.8.12",
+                "livewire/livewire": "^4.4.9",
                 "nette/php-generator": "^4.0",
                 "php": "^8.2",
                 "ryangjchandler/blade-capture-directive": "^1.0",
@@ -3264,20 +3264,20 @@
                 "issues": "https://github.com/filamentphp/filament/issues",
                 "source": "https://github.com/filamentphp/filament"
             },
-            "time": "2026-12-18T12:02:41+00:00"
+            "time": "2026-12-18T12:06:43+00:00"
         },
         {
             "name": "filament/tables",
-            "version": "v4.17.7",
+            "version": "v5.12.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/filamentphp/tables.git",
-                "reference": "530d695b2990841a08f4132e4bdf8dd3cbdc6b23"
+                "reference": "90017d2f04cb7334d6016e8f7a6cdf29b86c7104"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/filamentphp/tables/zipball/530d695b2990841a08f4132e4bdf8dd3cbdc6b23",
-                "reference": "530d695b2990841a08f4132e4bdf8dd3cbdc6b23",
+                "url": "https://api.github.com/repos/filamentphp/tables/zipball/90017d2f04cb7334d6016e8f7a6cdf29b86c7104",
+                "reference": "90017d2f04cb7334d6016e8f7a6cdf29b86c7104",
                 "shasum": ""
             },
             "require": {
@@ -3310,20 +3310,20 @@
                 "issues": "https://github.com/filamentphp/filament/issues",
                 "source": "https://github.com/filamentphp/filament"
             },
-            "time": "2026-12-18T11:57:56+00:00"
+            "time": "2026-12-18T12:06:02+00:00"
         },
         {
             "name": "filament/widgets",
-            "version": "v4.17.7",
+            "version": "v5.12.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/filamentphp/widgets.git",
-                "reference": "facbc179edfef034387622e17a592b9080150021"
+                "reference": "7df093b50079e5f14c85ddcc3e50556f04ceda6e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/filamentphp/widgets/zipball/facbc179edfef034387622e17a592b9080150021",
-                "reference": "facbc179edfef034387622e17a592b9080150021",
+                "url": "https://api.github.com/repos/filamentphp/widgets/zipball/7df093b50079e5f14c85ddcc3e50556f04ceda6e",
+                "reference": "7df093b50079e5f14c85ddcc3e50556f04ceda6e",
                 "shasum": ""
             },
             "require": {
@@ -3354,7 +3354,7 @@
                 "issues": "https://github.com/filamentphp/filament/issues",
                 "source": "https://github.com/filamentphp/filament"
             },
-            "time": "2026-12-18T12:06:08+00:00"
+            "time": "2026-12-18T12:04:06+00:00"
         },
         {
             "name": "fruitcake/php-cors",
@@ -5739,16 +5739,16 @@
         },
         {
             "name": "livewire/livewire",
-            "version": "v3.8.15",
+            "version": "v4.4.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/livewire/livewire.git",
-                "reference": "bdcc17057d982d30c6464e29e339fe5aae55f623"
+                "reference": "bc405ddd36eea5f08a60113ea79d3030ba3b9911"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/livewire/livewire/zipball/bdcc17057d982d30c6464e29e339fe5aae55f623",
-                "reference": "bdcc17057d982d30c6464e29e339fe5aae55f623",
+                "url": "https://api.github.com/repos/livewire/livewire/zipball/bc405ddd36eea5f08a60113ea79d3030ba3b9911",
+                "reference": "bc405ddd36eea5f08a60113ea79d3030ba3b9911",
                 "shasum": ""
             },
             "require": {
@@ -5803,7 +5803,7 @@
             "description": "A front-end framework for Laravel.",
             "support": {
                 "issues": "https://github.com/livewire/livewire/issues",
-                "source": "https://github.com/livewire/livewire/tree/v3.8.15"
+                "source": "https://github.com/livewire/livewire/tree/v4.4.14"
             },
             "funding": [
                 {
@@ -5811,7 +5811,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-14T16:09:55+00:00"
+            "time": "2026-12-29T02:38:59+00:00"
         },
         {
             "name": "masterminds/html5",
